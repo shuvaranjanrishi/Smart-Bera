@@ -1,0 +1,107 @@
+<resources>
+    <string name="app_name">Smart Bera</string>
+    <string name="app_display_name">Smart Bera</string>
+    <string name="app_tagline">All emergency services at your fingertips</string>
+
+    <string name="open"></string>
+    <string name="close"></string>
+
+    <!-- Navigation Drawer -->
+    <string name="drawer_header_title">Smart Bera Online Service</string>
+    <string name="drawer_header_subtitle">All essential services in one place</string>
+    <string name="drawer_group_task">Info &amp; Support</string>
+    <string name="drawer_group_more">More</string>
+    <string name="menu_developer">About Developer</string>
+    <string name="menu_about">About App</string>
+    <string name="menu_rate">Rate Us</string>
+    <string name="menu_share">Share App</string>
+    <string name="menu_exit">Exit</string>
+
+    <!-- Drawer Footer Controls -->
+    <string name="lang_toggle_label">EN</string>
+    <string name="theme_light_label">Light</string>
+    <string name="theme_dark_label">Dark</string>
+    <string name="cd_language_switch">Switch language</string>
+    <string name="cd_theme_switch">Switch theme mode</string>
+    <string name="cd_menu">Menu</string>
+    <string name="cd_back">Go back</string>
+
+    <!-- Home Screen -->
+    <string name="notice_label">Notice</string>
+    <string name="notice_marquee">                     Assalamu Alaikum, dear residents of Bera. Welcome to our online public service application built for the people of Bera Upazila. Share your feedback with us to help make this service even better.</string>
+    <string name="services_heading">Services</string>
+    <string name="service_newspaper">Newspaper</string>
+    <string name="service_hospital">Hospital</string>
+    <string name="service_blood_donor">Blood Donor</string>
+    <string name="service_ambulance">Ambulance</string>
+    <string name="service_doctor">Doctors</string>
+    <string name="service_fire">Fire Service</string>
+    <string name="service_helpline">Helpline</string>
+    <string name="service_police">Police Station</string>
+    <string name="service_electrician">Electrician &amp; Tech</string>
+    <string name="service_journalist">Journalist</string>
+    <string name="service_electricity">Rural Electricity</string>
+    <string name="service_science">Science Foundation</string>
+    <string name="service_restaurant">Restaurant</string>
+    <string name="service_bus">Bus Ticket</string>
+    <string name="service_rail">Rail Service</string>
+    <string name="service_eseba">e-Services</string>
+    <string name="service_places">Famous Places</string>
+    <string name="service_house_rent">House Rent</string>
+    <string name="service_update_news">Update News</string>
+    <string name="service_jobs">Job News</string>
+
+    <!-- Dialogs & Toasts -->
+    <string name="coming_soon">Coming soon</string>
+    <string name="exit_title">Exit!</string>
+    <string name="exit_message">Do you want to exit the app?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="press_again_exit">Press again to exit</string>
+    <string name="share_text_prefix">Smart Bera - All essential services at your fingertips</string>
+
+    <!-- About App -->
+    <string name="about_title">About App</string>
+    <string name="version_format">Version: v%1$s</string>
+    <string name="about_location_badge">Bera Upazila, Pabna — Online Citizen Service Platform</string>
+    <string name="about_goal_title">Our Mission &amp; Purpose</string>
+    <string name="about_description">Assalamu Alaikum, dear residents of Bera. Welcome to our online public service application. This platform was created to make emergency contacts, healthcare information, and daily digital services easily accessible for everyone in Bera Upazila. Feel free to share your feedback or suggest new services you would like us to add. Thank you for using Smart Bera.</string>
+    <string name="about_highlights_title">What\'s Inside</string>
+    <string name="about_highlights_body">• Emergency: Police station, fire service, ambulance &amp; 999 helpline\n• Healthcare: Local hospitals, specialist doctors &amp; blood donors\n• Daily e-Services: News, bus tickets, rural electricity, e-services &amp; jobs</string>
+    <string name="btn_rate_us">Rate Us</string>
+    <string name="btn_share_app">Share</string>
+
+    <!-- Developer -->
+    <string name="developer_title">About Developer</string>
+    <string name="developer_team_name">Team Smart Bera</string>
+    <string name="developer_role">Android App Developers</string>
+    <string name="developer_members_label">Development Team Members</string>
+    <string name="developer_contact_title">Contact Information</string>
+    <string name="developer_phone_label">WhatsApp / Mobile</string>
+    <string name="developer_email_label">Email</string>
+    <string name="developer_website_label">Website</string>
+    <string name="developer_website_cta">Visit Google Sites</string>
+    <string name="developer_location_label">Location</string>
+    <string name="developer_location_value">Dhaka, Bangladesh</string>
+    <string name="developer_call_cta">Call Now</string>
+
+    <!-- Common & Service Pages -->
+    <string name="call_now">Call Now</string>
+    <string name="title_doctors">Doctor Directory</string>
+    <string name="title_service1">Bera Daily News</string>
+    <string name="title_service2">Hospitals in Bera Upazila</string>
+    <string name="title_service3">Call for Blood Donors</string>
+    <string name="title_service4">Bera Ambulance Service</string>
+    <string name="title_service5">Fire Service &amp; Civil Defence</string>
+    <string name="title_service6">National Free Helplines</string>
+    <string name="title_service7">Bera Model Police Station</string>
+    <string name="title_service8">Electricians &amp; Technicians</string>
+    <string name="title_service9">Journalists in Bera Upazila</string>
+    <string name="title_service10">Bera Rural Electricity</string>
+    <string name="title_service11">BigganCharcha Foundation</string>
+    <string name="title_service12">Select Your Required Service</string>
+    <string name="web_places_title">Places in Bera Upazila</string>
+    <string name="no_internet_title">Something Went Wrong!</string>
+    <string name="no_internet_subtitle">It seems that there is no active internet connection.</string>
+    <string name="no_internet_note">Note: An active internet connection is required to access this service. Please turn on your internet connection and try again. Thank you.</string>
+</resources>

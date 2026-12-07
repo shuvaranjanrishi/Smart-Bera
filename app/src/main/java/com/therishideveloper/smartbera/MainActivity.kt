@@ -16,6 +16,7 @@ import androidx.drawerlayout.widget.DrawerLayout
 import com.denzcoskun.imageslider.ImageSlider
 import com.denzcoskun.imageslider.constants.ScaleTypes
 import com.denzcoskun.imageslider.models.SlideModel
+import com.google.android.material.card.MaterialCardView
 import com.google.android.material.navigation.NavigationView
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -62,7 +63,12 @@ class MainActivity : BaseActivity() {
         tv.isSelected = true
 
         tvDate = findViewById(R.id.tvDate)
-        val formatter = SimpleDateFormat("MMMM dd, yyyy", Locale.US).apply {
+        val dateLocale = if (SettingsPrefs.getLanguage(this) == SettingsPrefs.LANG_BANGLA) {
+            Locale("bn", "BD")
+        } else {
+            Locale.US
+        }
+        val formatter = SimpleDateFormat("MMMM dd, yyyy", dateLocale).apply {
             timeZone = TimeZone.getDefault()
         }
         tvDate.text = formatter.format(Date())
@@ -74,6 +80,8 @@ class MainActivity : BaseActivity() {
         toggle = ActionBarDrawerToggle(this, drawerLayout, R.string.open, R.string.close)
         drawerLayout.addDrawerListener(toggle)
         toggle.syncState()
+
+        setupDrawerFooter()
 
         navigationView.setNavigationItemSelectedListener { item ->
             when (item.itemId) {
@@ -102,10 +110,10 @@ class MainActivity : BaseActivity() {
                             putExtra(Intent.EXTRA_SUBJECT, getString(R.string.app_name))
                             putExtra(
                                 Intent.EXTRA_TEXT,
-                                "\nস্মার্ট বেড়া - জরুরি সকল সেবা হাতের মুঠোয়\n$PLAY_STORE_URL\n"
+                                "\n${getString(R.string.share_text_prefix)}\n$PLAY_STORE_URL\n"
                             )
                         }
-                        startActivity(Intent.createChooser(shareIntent, "Share via"))
+                        startActivity(Intent.createChooser(shareIntent, getString(R.string.btn_share_app)))
                     } catch (_: Exception) {
                     }
                     drawerLayout.closeDrawers()
@@ -113,16 +121,16 @@ class MainActivity : BaseActivity() {
                 R.id.mExit -> {
                     AlertDialog.Builder(this)
                         .setIcon(R.drawable.warning)
-                        .setTitle("বাহির!")
-                        .setMessage("আপনি কি বের হতে চান?")
-                        .setPositiveButton("হ্যাঁ") { _, _ ->
+                        .setTitle(R.string.exit_title)
+                        .setMessage(R.string.exit_message)
+                        .setPositiveButton(R.string.yes) { _, _ ->
                             val intent = Intent(Intent.ACTION_MAIN).apply {
                                 addCategory(Intent.CATEGORY_HOME)
                                 flags = Intent.FLAG_ACTIVITY_NEW_TASK
                             }
                             startActivity(intent)
                         }
-                        .setNegativeButton("না", null)
+                        .setNegativeButton(R.string.no, null)
                         .show()
                     drawerLayout.closeDrawers()
                 }
@@ -154,36 +162,40 @@ class MainActivity : BaseActivity() {
         button7.setOnClickListener { startActivity(Intent(this, Service_6::class.java)) }
         button8.setOnClickListener { startActivity(Intent(this, Service_7::class.java)) }
         button9.setOnClickListener {
-            Toast.makeText(this, "শীঘ্রই আসছে", Toast.LENGTH_LONG).show()
+            Toast.makeText(this, getString(R.string.coming_soon), Toast.LENGTH_LONG).show()
         }
         button10.setOnClickListener { startActivity(Intent(this, Service_9::class.java)) }
         button11.setOnClickListener { startActivity(Intent(this, Service_10::class.java)) }
         button12.setOnClickListener { startActivity(Intent(this, Service_11::class.java)) }
         button13.setOnClickListener {
-            openWeb("https://www.foodpanda.com.bd/city/pabna", "রেস্টুরেন্ট")
+            openWeb("https://www.foodpanda.com.bd/city/pabna", getString(R.string.service_restaurant))
         }
         button14.setOnClickListener {
-            openWeb("https://www.shohoz.com/bus-tickets", "বাস টিকেট")
+            openWeb("https://www.shohoz.com/bus-tickets", getString(R.string.service_bus))
         }
         button15.setOnClickListener {
-            Toast.makeText(this, "শীঘ্রই আসছে", Toast.LENGTH_LONG).show()
+            Toast.makeText(this, getString(R.string.coming_soon), Toast.LENGTH_LONG).show()
         }
         button16.setOnClickListener { startActivity(Intent(this, Service_12::class.java)) }
         button17.setOnClickListener {
-            openWeb("https://bera.pabna.gov.bd/", "বেড়া উপজেলা পরিচিতি স্থানসমূহ")
+            openWeb("https://bera.pabna.gov.bd/", getString(R.string.web_places_title))
         }
         button18.setOnClickListener {
             openWeb("https://www.facebook.com/groups/189051940792725/", "Flat Booking.com")
         }
         button19.setOnClickListener {
-            openWeb("https://razibofficial.blogspot.com/?m=1", "আপডেট নিউজ")
+            openWeb("https://razibofficial.blogspot.com/?m=1", getString(R.string.service_update_news))
         }
         button20.setOnClickListener {
-            openWeb("https://www.facebook.com/groups/192841586705079", "চাকরির খবর")
+            openWeb("https://www.facebook.com/groups/192841586705079", getString(R.string.service_jobs))
         }
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() {
+                if (drawerLayout.isDrawerOpen(GravityCompat.START)) {
+                    drawerLayout.closeDrawer(GravityCompat.START)
+                    return
+                }
                 if (mBackPressed + TIME_INTERVAL > System.currentTimeMillis()) {
                     val intent = Intent(Intent.ACTION_MAIN).apply {
                         addCategory(Intent.CATEGORY_HOME)
@@ -191,11 +203,43 @@ class MainActivity : BaseActivity() {
                     }
                     startActivity(intent)
                 } else {
-                    Toast.makeText(baseContext, "Press again to exit", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(baseContext, getString(R.string.press_again_exit), Toast.LENGTH_SHORT).show()
                 }
                 mBackPressed = System.currentTimeMillis()
             }
         })
+    }
+
+    private fun setupDrawerFooter() {
+        val btnToggleLanguage: MaterialCardView = findViewById(R.id.btnToggleLanguage)
+        val tvLanguageToggle: TextView = findViewById(R.id.tvLanguageToggle)
+        val tvDrawerAppVersion: TextView = findViewById(R.id.tvDrawerAppVersion)
+        val btnToggleTheme: MaterialCardView = findViewById(R.id.btnToggleTheme)
+        val ivThemeIcon: ImageView = findViewById(R.id.ivThemeIcon)
+        val tvThemeToggle: TextView = findViewById(R.id.tvThemeToggle)
+
+        tvDrawerAppVersion.text = "v${getAppVersionName()}"
+
+        val currentLang = SettingsPrefs.getLanguage(this)
+        tvLanguageToggle.text = if (currentLang == SettingsPrefs.LANG_BANGLA) "বাংলা" else "EN"
+
+        val isDark = SettingsPrefs.isDarkMode(this)
+        ivThemeIcon.setImageResource(if (isDark) R.drawable.ic_dark_mode else R.drawable.ic_light_mode)
+        tvThemeToggle.text = getString(if (isDark) R.string.theme_dark_label else R.string.theme_light_label)
+
+        btnToggleLanguage.setOnClickListener {
+            val nextLang = if (SettingsPrefs.getLanguage(this) == SettingsPrefs.LANG_BANGLA) {
+                SettingsPrefs.LANG_ENGLISH
+            } else {
+                SettingsPrefs.LANG_BANGLA
+            }
+            SettingsPrefs.setLanguage(this, nextLang)
+        }
+
+        btnToggleTheme.setOnClickListener {
+            val nextDark = !SettingsPrefs.isDarkMode(this)
+            SettingsPrefs.setDarkMode(this, nextDark)
+        }
     }
 
     private fun openPlayStore() {

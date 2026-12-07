@@ -8,4 +8,25 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="app_themecolor">@color/FF018787</color>
+
+    <!-- Semantic Theme Colors (Light) -->
+    <color name="surface_bg">#F4F4F4</color>
+    <color name="surface_alt_bg">#F3F8F8</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="service_card_bg">#C6F8F1</color>
+    <color name="service_card_alt_bg">#EAF6F5</color>
+    <color name="grid_container_bg">#19424242</color>
+    <color name="marquee_bg">#EFEDED</color>
+    <color name="card_stroke">#DCECEB</color>
+    <color name="divider_color">#E0E6E6</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#535050</color>
+    <color name="text_accent_phone">#9F4124</color>
+    <color name="text_teal_dark">#00695C</color>
+    <color name="drawer_bg">#FFFFFF</color>
+    <color name="drawer_footer_bg">#F6FAFA</color>
+    <color name="drawer_icon_tint">#027E7D</color>
+    <color name="chip_bg">#E6F4F3</color>
+    <color name="splash_bg">#FDFCFC</color>
+    <color name="header_subtitle">#E0F2F1</color>
 </resources>

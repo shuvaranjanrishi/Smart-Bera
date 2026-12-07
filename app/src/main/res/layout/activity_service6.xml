@@ -4,11 +4,12 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/surface_bg"
     tools:context=".Service_6">
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="match_parent"
         android:orientation="vertical"
         android:id="@+id/Service6"
         android:visibility="visible"
@@ -25,13 +26,15 @@
                 android:id="@+id/back6"
                 android:layout_width="30dp"
                 android:layout_height="30dp"
+                android:contentDescription="@string/cd_back"
                 android:src="@drawable/back"
                 />
             <TextView
                 android:fontFamily="@font/regular"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="বিনামূল্যে যেকোনো সেবা পেতে কল করুন"
+                android:layout_marginEnd="36dp"
+                android:text="@string/title_service6"
                 android:textColor="@color/white"
                 android:gravity="center"
                 android:textSize="20dp"
@@ -42,19 +45,19 @@
 
         <ScrollView
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="match_parent"
             >
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:background="#F4F4F4"
+                android:background="@color/surface_bg"
 
                 >
 
                 <androidx.cardview.widget.CardView
-                    android:backgroundTint="#C6F8F1"
+                    android:backgroundTint="@color/service_card_bg"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
@@ -102,14 +105,14 @@
                                 android:layout_height="wrap_content"
                                 android:textSize="21dp"
                                 android:text="জাতীয় জরুরি সেবা"
-                                android:textColor="@color/black"
+                                android:textColor="@color/text_primary"
                                 />
 
                             <TextView
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="999"
-                                android:textColor="#9F4124"
+                                android:textColor="@color/text_accent_phone"
                                 android:textSize="16dp"
                                 android:layout_marginTop="4dp"
                                 android:textIsSelectable="true"
@@ -141,10 +144,10 @@
                                 android:fontFamily="@font/regular"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Call Now"
+                                android:text="@string/call_now"
                                 android:textSize="15dp"
                                 android:gravity="center"
-                                android:textColor="#3C3B3B"
+                                android:textColor="@color/text_secondary"
                                 android:layout_marginBottom="10dp"
                                 />
 
@@ -163,11 +166,11 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#AFADAD"
+                    android:background="@color/divider_color"
                     />
 
                 <androidx.cardview.widget.CardView
-                    android:backgroundTint="#C6F8F1"
+                    android:backgroundTint="@color/service_card_bg"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
@@ -215,14 +218,14 @@
                                 android:layout_height="wrap_content"
                                 android:textSize="21dp"
                                 android:text="জাতীয় হট লাইন"
-                                android:textColor="@color/black"
+                                android:textColor="@color/text_primary"
                                 />
 
                             <TextView
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="16575"
-                                android:textColor="#9F4124"
+                                android:textColor="@color/text_accent_phone"
                                 android:textSize="16dp"
                                 android:layout_marginTop="4dp"
                                 android:textIsSelectable="true"
@@ -254,10 +257,10 @@
                                 android:fontFamily="@font/regular"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Call Now"
+                                android:text="@string/call_now"
                                 android:textSize="15dp"
                                 android:gravity="center"
-                                android:textColor="#3C3B3B"
+                                android:textColor="@color/text_secondary"
                                 android:layout_marginBottom="10dp"
                                 />
 
@@ -278,11 +281,11 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#AFADAD"
+                    android:background="@color/divider_color"
                     />
 
                 <androidx.cardview.widget.CardView
-                    android:backgroundTint="#C6F8F1"
+                    android:backgroundTint="@color/service_card_bg"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
@@ -330,14 +333,14 @@
                                 android:layout_height="wrap_content"
                                 android:textSize="21dp"
                                 android:text="নারী ও শিশু নির্যাতন প্রতিরোধ"
-                                android:textColor="@color/black"
+                                android:textColor="@color/text_primary"
                                 />
 
                             <TextView
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="109"
-                                android:textColor="#9F4124"
+                                android:textColor="@color/text_accent_phone"
                                 android:textSize="16dp"
                                 android:layout_marginTop="4dp"
                                 android:textIsSelectable="true"
@@ -369,10 +372,10 @@
                                 android:fontFamily="@font/regular"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Call Now"
+                                android:text="@string/call_now"
                                 android:textSize="15dp"
                                 android:gravity="center"
-                                android:textColor="#3C3B3B"
+                                android:textColor="@color/text_secondary"
                                 android:layout_marginBottom="10dp"
                                 />
 
@@ -393,10 +396,10 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#AFADAD"
+                    android:background="@color/divider_color"
                     />
                 <androidx.cardview.widget.CardView
-                    android:backgroundTint="#C6F8F1"
+                    android:backgroundTint="@color/service_card_bg"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
@@ -444,14 +447,14 @@
                                 android:layout_height="wrap_content"
                                 android:textSize="21dp"
                                 android:text="শিশুর সহায়তায় ফোন"
-                                android:textColor="@color/black"
+                                android:textColor="@color/text_primary"
                                 />
 
                             <TextView
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="1098"
-                                android:textColor="#9F4124"
+                                android:textColor="@color/text_accent_phone"
                                 android:textSize="16dp"
                                 android:layout_marginTop="4dp"
                                 android:textIsSelectable="true"
@@ -483,10 +486,10 @@
                                 android:fontFamily="@font/regular"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Call Now"
+                                android:text="@string/call_now"
                                 android:textSize="15dp"
                                 android:gravity="center"
-                                android:textColor="#3C3B3B"
+                                android:textColor="@color/text_secondary"
                                 android:layout_marginBottom="10dp"
                                 />
 
@@ -507,10 +510,10 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#AFADAD"
+                    android:background="@color/divider_color"
                     />
                 <androidx.cardview.widget.CardView
-                    android:backgroundTint="#C6F8F1"
+                    android:backgroundTint="@color/service_card_bg"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
@@ -558,14 +561,14 @@
                                 android:layout_height="wrap_content"
                                 android:textSize="21dp"
                                 android:text="জাতীয় তথ্য ও সেবা"
-                                android:textColor="@color/black"
+                                android:textColor="@color/text_primary"
                                 />
 
                             <TextView
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="333"
-                                android:textColor="#9F4124"
+                                android:textColor="@color/text_accent_phone"
                                 android:textSize="16dp"
                                 android:layout_marginTop="4dp"
                                 android:textIsSelectable="true"
@@ -597,10 +600,10 @@
                                 android:fontFamily="@font/regular"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Call Now"
+                                android:text="@string/call_now"
                                 android:textSize="15dp"
                                 android:gravity="center"
-                                android:textColor="#3C3B3B"
+                                android:textColor="@color/text_secondary"
                                 android:layout_marginBottom="10dp"
                                 />
 
@@ -621,11 +624,11 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#AFADAD"
+                    android:background="@color/divider_color"
                     />
 
                 <androidx.cardview.widget.CardView
-                    android:backgroundTint="#C6F8F1"
+                    android:backgroundTint="@color/service_card_bg"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
@@ -673,14 +676,14 @@
                                 android:layout_height="wrap_content"
                                 android:textSize="21dp"
                                 android:text="দুদক"
-                                android:textColor="@color/black"
+                                android:textColor="@color/text_primary"
                                 />
 
                             <TextView
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="106"
-                                android:textColor="#9F4124"
+                                android:textColor="@color/text_accent_phone"
                                 android:textSize="16dp"
                                 android:layout_marginTop="4dp"
                                 android:textIsSelectable="true"
@@ -712,10 +715,10 @@
                                 android:fontFamily="@font/regular"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Call Now"
+                                android:text="@string/call_now"
                                 android:textSize="15dp"
                                 android:gravity="center"
-                                android:textColor="#3C3B3B"
+                                android:textColor="@color/text_secondary"
                                 android:layout_marginBottom="10dp"
                                 />
 
@@ -735,10 +738,10 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#AFADAD"
+                    android:background="@color/divider_color"
                     />
                 <androidx.cardview.widget.CardView
-                    android:backgroundTint="#C6F8F1"
+                    android:backgroundTint="@color/service_card_bg"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
@@ -786,14 +789,14 @@
                                 android:layout_height="wrap_content"
                                 android:textSize="21dp"
                                 android:text="সরকারি আইনি সেবা"
-                                android:textColor="@color/black"
+                                android:textColor="@color/text_primary"
                                 />
 
                             <TextView
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="16430"
-                                android:textColor="#9F4124"
+                                android:textColor="@color/text_accent_phone"
                                 android:textSize="16dp"
                                 android:layout_marginTop="4dp"
                                 android:textIsSelectable="true"
@@ -825,10 +828,10 @@
                                 android:fontFamily="@font/regular"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Call Now"
+                                android:text="@string/call_now"
                                 android:textSize="15dp"
                                 android:gravity="center"
-                                android:textColor="#3C3B3B"
+                                android:textColor="@color/text_secondary"
                                 android:layout_marginBottom="10dp"
                                 />
 
@@ -849,11 +852,11 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#AFADAD"
+                    android:background="@color/divider_color"
                     />
 
                 <androidx.cardview.widget.CardView
-                    android:backgroundTint="#C6F8F1"
+                    android:backgroundTint="@color/service_card_bg"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
@@ -901,14 +904,14 @@
                                 android:layout_height="wrap_content"
                                 android:textSize="21dp"
                                 android:text="দূর্যোগের আগাম বার্তা"
-                                android:textColor="@color/black"
+                                android:textColor="@color/text_primary"
                                 />
 
                             <TextView
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="1090"
-                                android:textColor="#9F4124"
+                                android:textColor="@color/text_accent_phone"
                                 android:textSize="16dp"
                                 android:layout_marginTop="4dp"
                                 android:textIsSelectable="true"
@@ -940,10 +943,10 @@
                                 android:fontFamily="@font/regular"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Call Now"
+                                android:text="@string/call_now"
                                 android:textSize="15dp"
                                 android:gravity="center"
-                                android:textColor="#3C3B3B"
+                                android:textColor="@color/text_secondary"
                                 android:layout_marginBottom="10dp"
                                 />
 
@@ -964,11 +967,11 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#AFADAD"
+                    android:background="@color/divider_color"
                     />
 
                 <androidx.cardview.widget.CardView
-                    android:backgroundTint="#C6F8F1"
+                    android:backgroundTint="@color/service_card_bg"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
@@ -1016,14 +1019,14 @@
                                 android:layout_height="wrap_content"
                                 android:textSize="21dp"
                                 android:text="ভূমি সেবা"
-                                android:textColor="@color/black"
+                                android:textColor="@color/text_primary"
                                 />
 
                             <TextView
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="16122"
-                                android:textColor="#9F4124"
+                                android:textColor="@color/text_accent_phone"
                                 android:textSize="16dp"
                                 android:layout_marginTop="4dp"
                                 android:textIsSelectable="true"
@@ -1055,10 +1058,10 @@
                                 android:fontFamily="@font/regular"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Call Now"
+                                android:text="@string/call_now"
                                 android:textSize="15dp"
                                 android:gravity="center"
-                                android:textColor="#3C3B3B"
+                                android:textColor="@color/text_secondary"
                                 android:layout_marginBottom="10dp"
                                 />
 
@@ -1079,7 +1082,7 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#AFADAD"
+                    android:background="@color/divider_color"
                     />
 
 

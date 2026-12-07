@@ -5,7 +5,7 @@
     android:id="@+id/Developer"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#F3F8F8"
+    android:background="@color/surface_alt_bg"
     android:orientation="vertical"
     tools:context=".Developer">
 
@@ -29,7 +29,7 @@
                 android:layout_width="48dp"
                 android:layout_height="48dp"
                 android:padding="10dp"
-                android:contentDescription="ফিরে যান"
+                android:contentDescription="@string/cd_back"
                 android:background="?attr/selectableItemBackgroundBorderless"
                 android:src="@drawable/back" />
 
@@ -40,7 +40,7 @@
                 android:fontFamily="@font/regular"
                 android:gravity="center"
                 android:paddingEnd="40dp"
-                android:text="ডেভেলপার সম্পর্কে"
+                android:text="@string/developer_title"
                 android:textColor="@color/white"
                 android:textSize="20sp"
                 android:textStyle="bold" />
@@ -67,10 +67,10 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="14dp"
-                app:cardBackgroundColor="@color/white"
+                app:cardBackgroundColor="@color/card_bg"
                 app:cardCornerRadius="18dp"
                 app:cardElevation="3dp"
-                app:strokeColor="#D5ECEA"
+                app:strokeColor="@color/card_stroke"
                 app:strokeWidth="1dp">
 
                 <RelativeLayout
@@ -89,10 +89,10 @@
                         android:layout_height="96dp"
                         android:layout_centerHorizontal="true"
                         android:layout_marginTop="42dp"
-                        app:cardBackgroundColor="@color/white"
+                        app:cardBackgroundColor="@color/card_bg"
                         app:cardCornerRadius="48dp"
                         app:cardElevation="5dp"
-                        app:strokeColor="@color/white"
+                        app:strokeColor="@color/card_bg"
                         app:strokeWidth="3dp">
 
                         <ImageView
@@ -118,8 +118,8 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/regular"
-                            android:text="টিম স্মার্ট বেড়া"
-                            android:textColor="#212121"
+                            android:text="@string/developer_team_name"
+                            android:textColor="@color/text_primary"
                             android:textSize="20sp"
                             android:textStyle="bold" />
 
@@ -127,7 +127,7 @@
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="6dp"
-                            app:cardBackgroundColor="#E0F2F1"
+                            app:cardBackgroundColor="@color/chip_bg"
                             app:cardCornerRadius="16dp"
                             app:cardElevation="0dp">
 
@@ -136,8 +136,8 @@
                                 android:layout_height="wrap_content"
                                 android:paddingHorizontal="14dp"
                                 android:paddingVertical="4dp"
-                                android:text="Android App Developers"
-                                android:textColor="#00695C"
+                                android:text="@string/developer_role"
+                                android:textColor="@color/text_teal_dark"
                                 android:textSize="12sp"
                                 android:textStyle="bold" />
 
@@ -147,14 +147,14 @@
                             android:layout_width="match_parent"
                             android:layout_height="1dp"
                             android:layout_marginVertical="14dp"
-                            android:background="#EDF2F2" />
+                            android:background="@color/divider_color" />
 
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
                             android:fontFamily="@font/regular"
-                            android:text="ডেভেলপমেন্ট টিম সদস্যবৃন্দ"
-                            android:textColor="#616161"
+                            android:text="@string/developer_members_label"
+                            android:textColor="@color/text_secondary"
                             android:textSize="13sp" />
 
                         <LinearLayout
@@ -168,10 +168,10 @@
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:layout_marginBottom="8dp"
-                                app:cardBackgroundColor="#F7FBFB"
+                                app:cardBackgroundColor="@color/service_card_alt_bg"
                                 app:cardCornerRadius="12dp"
                                 app:cardElevation="0dp"
-                                app:strokeColor="#DCECEB"
+                                app:strokeColor="@color/card_stroke"
                                 app:strokeWidth="1dp">
 
                                 <TextView
@@ -180,7 +180,7 @@
                                     android:gravity="center"
                                     android:paddingVertical="9dp"
                                     android:text="Razib Hasan  •  Imran Hossain  •  Ahasanul Islam"
-                                    android:textColor="#263238"
+                                    android:textColor="@color/text_primary"
                                     android:textSize="14sp"
                                     android:textStyle="bold" />
 
@@ -199,10 +199,10 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginBottom="16dp"
-                app:cardBackgroundColor="@color/white"
+                app:cardBackgroundColor="@color/card_bg"
                 app:cardCornerRadius="16dp"
                 app:cardElevation="2dp"
-                app:strokeColor="#E0ECEB"
+                app:strokeColor="@color/card_stroke"
                 app:strokeWidth="1dp">
 
                 <LinearLayout
@@ -218,8 +218,8 @@
                         android:paddingHorizontal="18dp"
                         android:paddingTop="12dp"
                         android:paddingBottom="6dp"
-                        android:text="যোগাযোগের তথ্য"
-                        android:textColor="#027E7D"
+                        android:text="@string/developer_contact_title"
+                        android:textColor="@color/text_teal_dark"
                         android:textSize="16sp"
                         android:textStyle="bold" />
 
@@ -253,15 +253,15 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="WhatsApp / মোবাইল"
-                                android:textColor="#757575"
+                                android:text="@string/developer_phone_label"
+                                android:textColor="@color/text_secondary"
                                 android:textSize="11sp" />
 
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="+8801840-084581"
-                                android:textColor="#212121"
+                                android:textColor="@color/text_primary"
                                 android:textIsSelectable="true"
                                 android:textSize="14sp"
                                 android:textStyle="bold" />
@@ -274,7 +274,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="1dp"
                         android:layout_marginHorizontal="18dp"
-                        android:background="#EFF4F4" />
+                        android:background="@color/divider_color" />
 
                     <!-- Email Row -->
                     <LinearLayout
@@ -306,15 +306,15 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="ইমেইল"
-                                android:textColor="#757575"
+                                android:text="@string/developer_email_label"
+                                android:textColor="@color/text_secondary"
                                 android:textSize="11sp" />
 
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
                                 android:text="Imran.hossain11681@gmail.com"
-                                android:textColor="#212121"
+                                android:textColor="@color/text_primary"
                                 android:textIsSelectable="true"
                                 android:textSize="14sp"
                                 android:textStyle="bold" />
@@ -327,7 +327,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="1dp"
                         android:layout_marginHorizontal="18dp"
-                        android:background="#EFF4F4" />
+                        android:background="@color/divider_color" />
 
                     <!-- Website Row -->
                     <LinearLayout
@@ -359,15 +359,15 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="ওয়েবসাইট"
-                                android:textColor="#757575"
+                                android:text="@string/developer_website_label"
+                                android:textColor="@color/text_secondary"
                                 android:textSize="11sp" />
 
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Visit Google Sites"
-                                android:textColor="#027E7D"
+                                android:text="@string/developer_website_cta"
+                                android:textColor="@color/text_teal_dark"
                                 android:textSize="14sp"
                                 android:textStyle="bold" />
 
@@ -379,7 +379,7 @@
                         android:layout_width="match_parent"
                         android:layout_height="1dp"
                         android:layout_marginHorizontal="18dp"
-                        android:background="#EFF4F4" />
+                        android:background="@color/divider_color" />
 
                     <!-- Location Row -->
                     <LinearLayout
@@ -407,15 +407,15 @@
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="ঠিকানা"
-                                android:textColor="#757575"
+                                android:text="@string/developer_location_label"
+                                android:textColor="@color/text_secondary"
                                 android:textSize="11sp" />
 
                             <TextView
                                 android:layout_width="wrap_content"
                                 android:layout_height="wrap_content"
-                                android:text="Dhaka, Bangladesh"
-                                android:textColor="#212121"
+                                android:text="@string/developer_location_value"
+                                android:textColor="@color/text_primary"
                                 android:textSize="14sp"
                                 android:textStyle="bold" />
 
@@ -457,7 +457,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginStart="8dp"
                         android:fontFamily="@font/regular"
-                        android:text="সরাসরি কল করুন"
+                        android:text="@string/developer_call_cta"
                         android:textColor="@color/white"
                         android:textSize="17sp"
                         android:textStyle="bold" />

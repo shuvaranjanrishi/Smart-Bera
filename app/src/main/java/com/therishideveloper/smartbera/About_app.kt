@@ -2,9 +2,7 @@ package com.therishideveloper.smartbera
 
 import android.content.ActivityNotFoundException
 import android.content.Intent
-import android.content.pm.PackageManager
 import android.net.Uri
-import android.os.Build
 import android.os.Bundle
 import android.widget.ImageView
 import android.widget.TextView
@@ -26,7 +24,7 @@ class About_app : BaseActivity() {
         }
 
         val versionName = getAppVersionName()
-        tvAppVersion.text = "ভার্সন: v$versionName"
+        tvAppVersion.text = getString(R.string.version_format, versionName)
 
         btnRateApp.setOnClickListener {
             try {
@@ -48,28 +46,13 @@ class About_app : BaseActivity() {
                     putExtra(Intent.EXTRA_SUBJECT, getString(R.string.app_name))
                     putExtra(
                         Intent.EXTRA_TEXT,
-                        "\nস্মার্ট বেড়া - জরুরি সকল সেবা হাতের মুঠোয়\n$PLAY_STORE_URL\n"
+                        "\n${getString(R.string.share_text_prefix)}\n$PLAY_STORE_URL\n"
                     )
                 }
-                startActivity(Intent.createChooser(shareIntent, "Share via"))
+                startActivity(Intent.createChooser(shareIntent, getString(R.string.btn_share_app)))
             } catch (_: Exception) {
             }
         }
-    }
-
-    private fun getAppVersionName(): String {
-        return runCatching {
-            val packageInfo = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
-                packageManager.getPackageInfo(
-                    packageName,
-                    PackageManager.PackageInfoFlags.of(0)
-                )
-            } else {
-                @Suppress("DEPRECATION")
-                packageManager.getPackageInfo(packageName, 0)
-            }
-            packageInfo.versionName ?: "1.0.4"
-        }.getOrDefault("1.0.4")
     }
 
     companion object {

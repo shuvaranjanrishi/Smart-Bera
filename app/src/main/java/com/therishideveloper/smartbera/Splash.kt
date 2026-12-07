@@ -10,7 +10,8 @@ import android.widget.ProgressBar
 
 class Splash : BaseActivity() {
 
-    override val useLightStatusBar: Boolean = true
+    override val useLightStatusBar: Boolean
+        get() = !isNightModeActive()
 
     private lateinit var progressBar: ProgressBar
     private lateinit var logo: ImageView

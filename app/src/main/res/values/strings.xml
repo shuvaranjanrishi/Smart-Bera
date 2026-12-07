@@ -1,14 +1,107 @@
 <resources>
     <string name="app_name">Smart Bera</string>
+    <string name="app_display_name">স্মার্ট বেড়া</string>
+    <string name="app_tagline">জরুরি সকল সেবা হাতের মুঠোয়</string>
 
     <string name="open"></string>
     <string name="close"></string>
 
-<!--    <string name="Ads_Control_Url">https://www.linkedin.com/in/md-imran-hossain-82a494263/</string>-->
+    <!-- Navigation Drawer -->
+    <string name="drawer_header_title">স্মার্ট বেড়া অনলাইন সেবা</string>
+    <string name="drawer_header_subtitle">জরুরি সকল সেবা হাতের মুঠোয়</string>
+    <string name="drawer_group_task">সেবা ও তথ্য</string>
+    <string name="drawer_group_more">অন্যান্য</string>
+    <string name="menu_developer">ডেভেলপার সম্পর্কে</string>
+    <string name="menu_about">অ্যাপ সম্পর্কে</string>
+    <string name="menu_rate">রেট দিন</string>
+    <string name="menu_share">শেয়ার করুন</string>
+    <string name="menu_exit">বাহির</string>
 
-<!--    &lt;!&ndash; Admob APP ID HERE &ndash;&gt;-->
-<!--    <string name="admob_APP_ID">ca-app-pub-3940256099942544~3347511713</string>-->
-<!--    &lt;!&ndash; Admob Ad Unit IDS Here &ndash;&gt;-->
-<!--    <string name="admob_INTERSTITIAL_UNIT_ID">ca-app-pub-3940256099942544/1033173712</string>-->
-<!--    <string name="admob_BANNER_UNIT_ID">ca-app-pub-3940256099942544/6300978111</string>-->
+    <!-- Drawer Footer Controls -->
+    <string name="lang_toggle_label">বাংলা</string>
+    <string name="theme_light_label">লাইট</string>
+    <string name="theme_dark_label">ডার্ক</string>
+    <string name="cd_language_switch">ভাষা পরিবর্তন করুন</string>
+    <string name="cd_theme_switch">থিম পরিবর্তন করুন</string>
+    <string name="cd_menu">মেনু</string>
+    <string name="cd_back">ফিরে যান</string>
+
+    <!-- Home Screen -->
+    <string name="notice_label">নোটিশ</string>
+    <string name="notice_marquee">                     আসসালামু আলাইকুম, প্রিয় বেড়াবাসী। আমাদের এই অনলাইন সেবামূলক অ্যাপটিতে যুক্ত হওয়ার জন্য আপনাদের সবাইকে জানাই স্বাগতম। আপনাদের সুবিধার কথা চিন্তা করে বেড়া-থানাবাসীদের জন্য এই অনলাইন সেবামূলক অ্যাপটি তৈরি করা। অ্যাপটি ব্যবহার করে আপনার কেমন লাগছে সেটা আমাদের সাথে শেয়ার করতে পারেন।</string>
+    <string name="services_heading">সেবা সমূহ</string>
+    <string name="service_newspaper">খবরের কাগজ</string>
+    <string name="service_hospital">হাসপাতাল</string>
+    <string name="service_blood_donor">ব্লাড ডোনার</string>
+    <string name="service_ambulance">এ্যাম্বুলেন্স</string>
+    <string name="service_doctor">ডাক্তার</string>
+    <string name="service_fire">ফায়ার সার্ভিস</string>
+    <string name="service_helpline">হেল্প লাইন</string>
+    <string name="service_police">থানা পুলিশ</string>
+    <string name="service_electrician">ইলেকট্রিশিয়ান ও মিস্ত্রি</string>
+    <string name="service_journalist">সাংবাদিক</string>
+    <string name="service_electricity">পল্লী বিদ্যুৎ</string>
+    <string name="service_science">বিজ্ঞান চর্চা ফাউন্ডেশন</string>
+    <string name="service_restaurant">রেস্টুরেন্ট</string>
+    <string name="service_bus">বাস টিকেট</string>
+    <string name="service_rail">রেল সেবা</string>
+    <string name="service_eseba">ই-সেবা</string>
+    <string name="service_places">পরিচিতি স্থান</string>
+    <string name="service_house_rent">বাসা ভাড়া</string>
+    <string name="service_update_news">আপডেট নিউজ</string>
+    <string name="service_jobs">চাকরির খবর</string>
+
+    <!-- Dialogs & Toasts -->
+    <string name="coming_soon">শীঘ্রই আসছে</string>
+    <string name="exit_title">বাহির!</string>
+    <string name="exit_message">আপনি কি বের হতে চান?</string>
+    <string name="yes">হ্যাঁ</string>
+    <string name="no">না</string>
+    <string name="press_again_exit">বের হতে আবার চাপুন</string>
+    <string name="share_text_prefix">স্মার্ট বেড়া - জরুরি সকল সেবা হাতের মুঠোয়</string>
+
+    <!-- About App -->
+    <string name="about_title">অ্যাপ সম্পর্কে</string>
+    <string name="version_format">ভার্সন: v%1$s</string>
+    <string name="about_location_badge">বেড়া উপজেলা, পাবনা — অনলাইন নাগরিক সেবা প্ল্যাটফর্ম</string>
+    <string name="about_goal_title">আমাদের লক্ষ্য ও উদ্দেশ্য</string>
+    <string name="about_description">আসসালামু আলাইকুম, প্রিয় বেড়াবাসী। আমাদের এই অনলাইন সেবামূলক অ্যাপটিতে যুক্ত হওয়ার জন্য আপনাদের সবাইকে জানাই স্বাগতম। আপনাদের সুবিধার কথা চিন্তা করে বেড়া-থানাবাসীদের জন্য এই অনলাইন সেবামূলক অ্যাপটি তৈরি করা। অ্যাপটি ব্যবহার করে আপনার কেমন লাগছে সেটা আমাদের সাথে শেয়ার করতে পারেন। অ্যাপটি ব্যবহারে কোনো রকম সমস্যা অনুভব করলে অবশ্যই আমাদের সাথে যোগাযোগ করবেন, আমরা সর্বোচ্চ চেষ্টা করে যাবো আপনাদের ভালো সার্ভিস দেওয়ার জন্য। অ্যাপটিতে যদি আপনারা কোনো সেবা যুক্ত করতে চান তাহলে অবশ্যই আমাদের জানাবেন, আমরা সেই সেবাটি যুক্ত করার চেষ্টা করবো। ধন্যবাদ...</string>
+    <string name="about_highlights_title">অ্যাপে যা যা থাকছে</string>
+    <string name="about_highlights_body">• জরুরি সেবা: থানা পুলিশ, ফায়ার সার্ভিস, অ্যাম্বুলেন্স ও ৯৯৯ হেল্পলাইন\n• স্বাস্থ্যসেবা: হাসপাতাল, বিশেষজ্ঞ ডাক্তার ও রক্তদাতা তথ্য\n• নাগরিক ও দৈনন্দিন সেবা: ই-সেবা, সংবাদ, বাস টিকেট, পল্লী বিদ্যুৎ ও চাকরির খবর</string>
+    <string name="btn_rate_us">রেট দিন</string>
+    <string name="btn_share_app">শেয়ার করুন</string>
+
+    <!-- Developer -->
+    <string name="developer_title">ডেভেলপার সম্পর্কে</string>
+    <string name="developer_team_name">টিম স্মার্ট বেড়া</string>
+    <string name="developer_role">Android App Developers</string>
+    <string name="developer_members_label">ডেভেলপমেন্ট টিম সদস্যবৃন্দ</string>
+    <string name="developer_contact_title">যোগাযোগের তথ্য</string>
+    <string name="developer_phone_label">WhatsApp / মোবাইল</string>
+    <string name="developer_email_label">ইমেইল</string>
+    <string name="developer_website_label">ওয়েবসাইট</string>
+    <string name="developer_website_cta">Visit Google Sites</string>
+    <string name="developer_location_label">ঠিকানা</string>
+    <string name="developer_location_value">ঢাকা, বাংলাদেশ</string>
+    <string name="developer_call_cta">সরাসরি কল করুন</string>
+
+    <!-- Common & Service Pages -->
+    <string name="call_now">কল করুন</string>
+    <string name="title_doctors">ডাক্তারদের তালিকা সমূহ</string>
+    <string name="title_service1">বেড়া প্রতিদিনের খবর</string>
+    <string name="title_service2">বেড়া থানার বিভিন্ন সরকারি-বেসরকারি হাসপাতাল সমূহ</string>
+    <string name="title_service3">যেকোনো গ্রুপের রক্তের প্রয়োজনে কল করুন</string>
+    <string name="title_service4">বেড়া এ্যাম্বুলেন্স সার্ভিস</string>
+    <string name="title_service5">ফায়ার সার্ভিস ও সিভিল ডিফেন্স</string>
+    <string name="title_service6">বিনামূল্যে যেকোনো সেবা পেতে কল করুন</string>
+    <string name="title_service7">বেড়া মডেল থানা পুলিশ</string>
+    <string name="title_service8">ইলেকট্রিশিয়ান ও মিস্ত্রিদের তালিকা সমূহ</string>
+    <string name="title_service9">বেড়া থানা কর্মরত সাংবাদিকদের তালিকা</string>
+    <string name="title_service10">বেড়া পল্লী বিদ্যুৎ</string>
+    <string name="title_service11">বিজ্ঞান চর্চা ফাউন্ডেশন</string>
+    <string name="title_service12">আপনার প্রয়োজনীয় সেবাটি নির্বাচন করুন</string>
+    <string name="web_places_title">বেড়া উপজেলা পরিচিতি স্থানসমূহ</string>
+    <string name="no_internet_title">সংযোগ পাওয়া যায়নি!</string>
+    <string name="no_internet_subtitle">আপনার ডিভাইসে সক্রিয় ইন্টারনেট সংযোগ নেই।</string>
+    <string name="no_internet_note">বিঃদ্রঃ এই সেবাটি পেতে আপনার ডিভাইসে অবশ্যই ইন্টারনেট কানেকশন থাকতে হবে। দয়া করে ইন্টারনেট সংযোগ চালু করে আবার চেষ্টা করুন। ধন্যবাদ।</string>
 </resources>

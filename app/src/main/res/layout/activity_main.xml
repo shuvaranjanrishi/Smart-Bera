@@ -4,7 +4,7 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/white"
+    android:background="@color/surface_bg"
     tools:context=".MainActivity">
 
     <androidx.drawerlayout.widget.DrawerLayout
@@ -37,7 +37,7 @@
                     android:layout_width="48dp"
                     android:layout_height="48dp"
                     android:padding="10dp"
-                    android:contentDescription="মেনু"
+                    android:contentDescription="@string/cd_menu"
                     android:background="?attr/selectableItemBackgroundBorderless"
                     android:src="@drawable/menu"
                     app:tint="#FFFFFF" />
@@ -52,7 +52,7 @@
                     android:maxLines="1"
                     android:paddingStart="6dp"
                     android:paddingEnd="6dp"
-                    android:text="স্মার্ট বেড়া"
+                    android:text="@string/app_display_name"
                     android:textColor="@color/white"
                     android:textSize="21sp"
                     android:textStyle="bold" />
@@ -99,7 +99,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:layout_below="@+id/appBar"
-                android:background="#F4F2F2"
+                android:background="@color/surface_bg"
                 android:visibility="visible"
                 tools:context=".MainActivity">
 
@@ -109,7 +109,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="38dp"
                     android:layout_marginVertical="5dp"
-                    android:background="#EFEDED"
+                    android:background="@color/marquee_bg"
                     android:orientation="horizontal">
 
                     <TextView
@@ -118,7 +118,7 @@
                         android:background="@color/teal_700"
                         android:fontFamily="@font/regular"
                         android:gravity="center"
-                        android:text="নোটিশ"
+                        android:text="@string/notice_label"
                         android:textColor="@color/white"
                         android:textSize="18sp" />
 
@@ -133,9 +133,8 @@
                         android:marqueeRepeatLimit="marquee_forever"
                         android:scrollHorizontally="true"
                         android:singleLine="true"
-                        android:text="                     আসসালামু আলাইকুম, প্রিয় বেড়াবাসী  আমাদের এই অনলাইন সেবামূলক অ্যাপটিতে যুক্ত হওয়ার জন্য আপনাদের সবাইকে
-জানাই স্বাগতম। আপনাদের সুবিধার কথা চিন্তা করে বেড়া থানা বাসীদের জন্য এই অনলাইন সেবামূলক অ্যাপটি তৈরি করা। অ্যাপটি  ব্যবহার করে আপনার কেমন লাগছে সেটা আমাদের সাথে শেয়ার করতে পারেন।"
-                        android:textColor="#333333"
+                        android:text="@string/notice_marquee"
+                        android:textColor="@color/text_primary"
                         android:textSize="16dp" />
 
                     <View
@@ -194,7 +193,7 @@
                         android:layout_below="@+id/cardimg"
                         android:layout_marginVertical="3dp"
                         android:gravity="center"
-                        android:text="সেবা সমূহ"
+                        android:text="@string/services_heading"
                         android:textColor="@color/white"
                         android:textSize="18dp" />
 
@@ -218,7 +217,7 @@
 
                     <LinearLayout
                         android:layout_width="match_parent"
-                        android:layout_height="match_parent"
+                        android:layout_height="wrap_content"
                         android:orientation="vertical">
 
 
@@ -228,12 +227,12 @@
                             android:layout_height="wrap_content"
                             android:layout_marginHorizontal="10dp"
                             android:alignmentMode="alignMargins"
-                            android:background="#19424242"
+                            android:background="@color/grid_container_bg"
                             android:columnCount="3"
                             android:columnOrderPreserved="false"
                             android:paddingTop="10dp"
                             android:paddingBottom="10dp"
-                            android:rowCount="3"
+                            android:rowCount="7"
 
                             >
 
@@ -243,13 +242,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button1"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -272,9 +270,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="খবরের কাগজ"
+                                        android:text="@string/service_newspaper"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -287,13 +285,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button2"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -314,9 +311,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="হাসপাতাল"
+                                        android:text="@string/service_hospital"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -331,13 +328,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button3"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -358,9 +354,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="ব্লাড ডোনার"
+                                        android:text="@string/service_blood_donor"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -372,13 +368,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button4"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -399,9 +394,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="এ্যাম্বুলেন্স"
+                                        android:text="@string/service_ambulance"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -416,13 +411,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button5"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -444,9 +438,9 @@
                                         android:layout_height="wrap_content"
                                         android:layout_marginTop="5dp"
                                         android:fontFamily="@font/regular"
-                                        android:text="ডাক্তার"
+                                        android:text="@string/service_doctor"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -458,13 +452,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button6"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -485,9 +478,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="ফায়ার সার্ভিস"
+                                        android:text="@string/service_fire"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -498,13 +491,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button7"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -526,9 +518,9 @@
                                         android:layout_height="wrap_content"
                                         android:layout_marginTop="5dp"
                                         android:fontFamily="@font/regular"
-                                        android:text="হেল্প লাইন"
+                                        android:text="@string/service_helpline"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -539,13 +531,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button8"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -567,9 +558,9 @@
                                         android:layout_height="wrap_content"
                                         android:layout_marginTop="5dp"
                                         android:fontFamily="@font/regular"
-                                        android:text="থানা পুলিশ"
+                                        android:text="@string/service_police"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -580,13 +571,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button9"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -609,9 +599,9 @@
                                         android:layout_marginTop="5dp"
                                         android:fontFamily="@font/regular"
                                         android:padding="2dp"
-                                        android:text="ইলেকট্রিশিয়ান ও মিস্ত্রি"
+                                        android:text="@string/service_electrician"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="14sp"
                                         android:textStyle="normal" />
 
@@ -622,13 +612,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button10"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -649,9 +638,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="সাংবাদিক"
+                                        android:text="@string/service_journalist"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -662,13 +651,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button11"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -690,9 +678,9 @@
                                         android:layout_height="wrap_content"
                                         android:layout_marginTop="5dp"
                                         android:fontFamily="@font/regular"
-                                        android:text="পল্লী বিদ্যুৎ"
+                                        android:text="@string/service_electricity"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -703,13 +691,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button12"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -731,9 +718,9 @@
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
                                         android:padding="3dp"
-                                        android:text="বিজ্ঞান চর্চা ফাউন্ডেশন"
+                                        android:text="@string/service_science"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="14sp"
                                         android:textStyle="normal" />
 
@@ -744,13 +731,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button13"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -771,9 +757,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="রেস্টুরেন্ট"
+                                        android:text="@string/service_restaurant"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -784,13 +770,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button14"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -811,9 +796,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="বাস টিকেট"
+                                        android:text="@string/service_bus"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -824,13 +809,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button15"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -851,9 +835,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="রেল সেবা"
+                                        android:text="@string/service_rail"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -864,13 +848,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button16"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -891,9 +874,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="ই-সেবা"
+                                        android:text="@string/service_eseba"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -904,13 +887,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button17"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -931,9 +913,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="পরিচিতি স্থান"
+                                        android:text="@string/service_places"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -944,13 +926,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button18"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -971,9 +952,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="বাসা ভাড়া"
+                                        android:text="@string/service_house_rent"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -984,13 +965,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button19"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -1011,9 +991,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="আপডেট নিউজ"
+                                        android:text="@string/service_update_news"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -1024,13 +1004,12 @@
                             <androidx.cardview.widget.CardView
                                 android:id="@+id/Button20"
                                 android:layout_width="0dp"
-                                android:layout_height="0dp"
-                                android:layout_rowWeight="1"
+                                android:layout_height="102dp"
                                 android:layout_columnWeight="1"
                                 android:layout_marginLeft="6dp"
                                 android:layout_marginRight="6dp"
                                 android:layout_marginBottom="16dp"
-                                android:backgroundTint="@color/white"
+                                android:backgroundTint="@color/card_bg"
                                 app:cardCornerRadius="8dp"
                                 app:cardElevation="8dp">
 
@@ -1051,9 +1030,9 @@
                                         android:layout_width="wrap_content"
                                         android:layout_height="wrap_content"
                                         android:fontFamily="@font/regular"
-                                        android:text="চাকরির খবর"
+                                        android:text="@string/service_jobs"
                                         android:textAlignment="center"
-                                        android:textColor="#353434"
+                                        android:textColor="@color/text_primary"
                                         android:textSize="15sp"
                                         android:textStyle="normal" />
 
@@ -1074,13 +1053,164 @@
         </RelativeLayout>
 
 
-        <com.google.android.material.navigation.NavigationView
-            android:id="@+id/nav_View"
-            android:layout_width="wrap_content"
+        <LinearLayout
+            android:id="@+id/drawerContainer"
+            android:layout_width="308dp"
             android:layout_height="match_parent"
             android:layout_gravity="start"
-            app:headerLayout="@layout/header"
-            app:menu="@menu/navigation_menu" />
+            android:background="@color/drawer_bg"
+            android:orientation="vertical">
+
+            <com.google.android.material.navigation.NavigationView
+                android:id="@+id/nav_View"
+                android:layout_width="match_parent"
+                android:layout_height="0dp"
+                android:layout_weight="1"
+                android:background="@android:color/transparent"
+                app:elevation="0dp"
+                app:headerLayout="@layout/header"
+                app:itemIconTint="@color/drawer_icon_tint"
+                app:itemTextColor="@color/text_primary"
+                app:menu="@menu/navigation_menu" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/divider_color" />
+
+            <!-- Drawer Bottom Row: Language (Left) | App Name & Version (Center) | Dark/Light Mode (Right) -->
+            <LinearLayout
+                android:id="@+id/drawerFooter"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@color/drawer_footer_bg"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="10dp">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/btnToggleLanguage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:minWidth="78dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    app:cardBackgroundColor="@color/chip_bg"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/app_themecolor"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="10dp">
+
+                        <ImageView
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:contentDescription="@string/cd_language_switch"
+                            android:src="@drawable/ic_language"
+                            app:tint="@color/text_teal_dark" />
+
+                        <TextView
+                            android:id="@+id/tvLanguageToggle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="@string/lang_toggle_label"
+                            android:textColor="@color/text_teal_dark"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical"
+                    android:paddingHorizontal="6dp">
+
+                    <TextView
+                        android:id="@+id/tvDrawerAppName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:ellipsize="end"
+                        android:fontFamily="@font/regular"
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:text="@string/app_display_name"
+                        android:textColor="@color/text_primary"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/tvDrawerAppVersion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="1dp"
+                        android:gravity="center"
+                        android:maxLines="1"
+                        android:text="v1.0.4"
+                        android:textColor="@color/text_secondary"
+                        android:textSize="11sp" />
+
+                </LinearLayout>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/btnToggleTheme"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:minWidth="78dp"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    app:cardBackgroundColor="@color/chip_bg"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="0dp"
+                    app:strokeColor="@color/app_themecolor"
+                    app:strokeWidth="1dp">
+
+                    <LinearLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="10dp">
+
+                        <ImageView
+                            android:id="@+id/ivThemeIcon"
+                            android:layout_width="16dp"
+                            android:layout_height="16dp"
+                            android:contentDescription="@string/cd_theme_switch"
+                            android:src="@drawable/ic_light_mode"
+                            app:tint="@color/text_teal_dark" />
+
+                        <TextView
+                            android:id="@+id/tvThemeToggle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="5dp"
+                            android:text="@string/theme_light_label"
+                            android:textColor="@color/text_teal_dark"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+        </LinearLayout>
 
 
         <LinearLayout

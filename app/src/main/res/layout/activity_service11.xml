@@ -4,11 +4,12 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/surface_bg"
     tools:context=".Service_11">
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="match_parent"
         android:orientation="vertical"
         android:id="@+id/Service11"
         android:visibility="visible"
@@ -25,14 +26,15 @@
                 android:id="@+id/back11"
                 android:layout_width="30dp"
                 android:layout_height="30dp"
+                android:contentDescription="@string/cd_back"
                 android:src="@drawable/back"
                 />
             <TextView
                 android:fontFamily="@font/regular"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="বিজ্ঞান চর্চা ফাউন্ডেশন"
-                android:layout_marginRight="40dp"
+                android:text="@string/title_service11"
+                android:layout_marginEnd="36dp"
                 android:textColor="@color/white"
                 android:gravity="center"
                 android:textSize="20dp"
@@ -43,12 +45,12 @@
 
         <ScrollView
             android:layout_width="match_parent"
-            android:layout_height="wrap_content">
+            android:layout_height="match_parent">
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="#FFFFFF"
+                android:background="@color/surface_bg"
                 tools:ignore="Orientation">
 
 
@@ -57,7 +59,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
                     android:layout_marginVertical="15dp"
-                    android:backgroundTint="#E5F0F4"
+                    android:backgroundTint="@color/service_card_alt_bg"
                     android:outlineSpotShadowColor="#009688"
                     app:cardCornerRadius="7dp"
                     app:cardElevation="0dp"
@@ -77,7 +79,7 @@
                             android:padding="8dp"
                             android:textStyle="bold"
                             android:text="BigganCharcha Foundation কী?"
-                            android:textColor="@color/black"
+                            android:textColor="@color/text_primary"
                             android:textSize="16sp" />
 
 
@@ -85,7 +87,7 @@
 
                             android:id="@+id/textView31"
                             android:layout_width="match_parent"
-                            android:layout_height="70dp"
+                            android:layout_height="wrap_content"
                             android:layout_marginStart="8dp"
                             android:layout_marginTop="2dp"
                             android:layout_marginEnd="8dp"
@@ -94,7 +96,7 @@
                             android:padding="8dp"
                             android:text="BigganCharcha Foundation একটি বিজ্ঞানভিত্তিক সামাজিক সংস্হা
 যেখানে বিভিন্ন বয়সের শিশুদের/শিক্ষার্থীদের আধুনিক বিজ্ঞান শিক্ষার লক্ষ্যে কাজ করে থাকে ।"
-                            android:textColor="#0C0103"
+                            android:textColor="@color/text_secondary"
                             android:textSize="14dp"
                             android:textStyle="normal"
                             app:layout_constraintEnd_toEndOf="parent"
@@ -112,7 +114,7 @@
                             android:justificationMode="inter_word"
                             android:padding="8dp"
                             android:text="BigganCharcha Foundation এর কাজের জায়গা? "
-                            android:textColor="#130F10"
+                            android:textColor="@color/text_primary"
                             android:textSize="14dp"
                             android:textStyle="bold"
                             app:layout_constraintEnd_toEndOf="parent"
@@ -128,7 +130,7 @@
                             android:gravity="top"
                             android:padding="8dp"
                             android:text="দুর্গম গ্রামে বা শহরে যেখানে বিজ্ঞান অনুশীলন থেকে বঞ্চিত সেখানে বিভিন্ন প্রোজেক্ট এবং সেমিনার এর মাধ্যমে শিক্ষার্থী/ শিশুদের বিজ্ঞান চর্চার বিকাশ ঘটায় ।"
-                            android:textColor="#130F10"
+                            android:textColor="@color/text_secondary"
                             android:textSize="14dp"
                             android:textStyle="italic"
                             app:layout_constraintEnd_toEndOf="parent"
@@ -146,7 +148,7 @@
                             android:justificationMode="inter_word"
                             android:padding="8dp"
                             android:text="BigganCharcha Foundation কেন কাজ করে?"
-                            android:textColor="#130F10"
+                            android:textColor="@color/text_primary"
                             android:textSize="14dp"
                             android:textStyle="bold"
                             app:layout_constraintEnd_toEndOf="parent"
@@ -164,7 +166,7 @@
                             android:padding="8dp"
                             android:text="বর্তমান সময়ে  বিজ্ঞানে যেভাবে আধুনিকত্ব এবং নতুনত্ব সংযুক্ত হচ্ছে
 সেখানে রাজধানী ও বড় নগরীর শিশুদের কিছুটা বিজ্ঞান চর্চা থাকলেও গ্রামের দিক টাতে খুবই পিছিয়ে আছে। আধুনিক বিজ্ঞানের সাথে শিক্ষার্থীদের /শিশুদের মেলবন্ধন না ঘটালে বিজ্ঞান চর্চার যে শুন্য স্থান তৈরী হবে তা একটি জেনারেশনকে পিছিয়ে ফেলবে । এই Foundation  টি বৈজ্ঞানিক চিন্তাধারা, ঘটনা, থিয়োরি, রোবোটিকস, আর্টিফিশিয়াল ইন্টেলিজেন্স, ইলেকট্রনিকস, কন্ট্রোলিং, অরিগামি, হিউম্যান ব্রেইন এবং বৈজ্ঞানিক ব্যাখ্যা নিয়ে কাজ করে।"
-                            android:textColor="#130F10"
+                            android:textColor="@color/text_secondary"
                             android:textSize="14dp"
                             android:textStyle="italic"
                             app:layout_constraintEnd_toEndOf="parent"
@@ -181,7 +183,7 @@
                             android:justificationMode="inter_word"
                             android:padding="8dp"
                             android:text="কেন BigganCharcha Foundation দরকার?"
-                            android:textColor="#130F10"
+                            android:textColor="@color/text_primary"
                             android:textSize="14dp"
                             android:textStyle="bold"
                             app:layout_constraintEnd_toEndOf="parent"
@@ -200,7 +202,7 @@
                             android:padding="8dp"
                             android:text="শিশুদের একাডেমিক শিখনের পাশাপাশি বাস্তবিক ও আধুনিক বিজ্ঞান অনুধাবনে সহায়তা করে।
 শিশুদের সৃজনশীল করা এবং চারিপাশের ঘটে যাওয়া ঘটনার পিছের কারণ খুঁজে বের করার সক্ষমতা তৈরী করে যাতে তারা out of the box চিন্তা করতে পারে যা বর্তমান সামাজিক ব্যবস্থায় যোগ্য লিডার গঠনে সহায়তা করবে।"
-                            android:textColor="#130F10"
+                            android:textColor="@color/text_secondary"
                             android:textSize="14dp"
                             android:textStyle="italic"
                             app:layout_constraintEnd_toEndOf="parent"

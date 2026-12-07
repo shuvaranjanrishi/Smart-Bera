@@ -5,12 +5,13 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="@color/surface_bg"
     tools:context=".Doctor_list">
 
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="match_parent"
         android:orientation="vertical"
         android:id="@+id/Service4"
         android:visibility="visible"
@@ -27,13 +28,15 @@
                 android:id="@+id/back4"
                 android:layout_width="30dp"
                 android:layout_height="30dp"
+                android:contentDescription="@string/cd_back"
                 android:src="@drawable/back"
                 />
             <TextView
                 android:fontFamily="@font/regular"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="ডাক্তারদের তালিকা সমূহ"
+                android:layout_marginEnd="36dp"
+                android:text="@string/title_doctors"
                 android:textColor="@color/white"
                 android:gravity="center"
                 android:textSize="20dp"
@@ -44,19 +47,19 @@
 
         <ScrollView
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
+            android:layout_height="match_parent"
             >
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:background="#F4F4F4"
+                android:background="@color/surface_bg"
 
                 >
 
                 <androidx.cardview.widget.CardView
-                    android:backgroundTint="#C6F8F1"
+                    android:backgroundTint="@color/service_card_bg"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
@@ -104,7 +107,7 @@
                                 android:layout_height="wrap_content"
                                 android:textSize="21dp"
                                 android:text="ডাঃ ফাতেমা তুয জান্নাত"
-                                android:textColor="@color/black"
+                                android:textColor="@color/text_primary"
                                 />
 
                             <TextView
@@ -112,7 +115,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="4dp"
                                 android:text="Bera Hospital"
-                                android:textColor="#535050"
+                                android:textColor="@color/text_secondary"
                                 android:textIsSelectable="true"
                                 android:textSize="14sp" />
 
@@ -120,7 +123,7 @@
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="01816-648044"
-                                android:textColor="#9F4124"
+                                android:textColor="@color/text_accent_phone"
                                 android:textSize="16dp"
                                 android:layout_marginTop="4dp"
                                 android:textIsSelectable="true"
@@ -152,10 +155,10 @@
                                 android:fontFamily="@font/regular"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Call Now"
+                                android:text="@string/call_now"
                                 android:textSize="15dp"
                                 android:gravity="center"
-                                android:textColor="#3C3B3B"
+                                android:textColor="@color/text_secondary"
                                 android:layout_marginBottom="10dp"/>
 
 
@@ -172,12 +175,12 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#AFADAD"
+                    android:background="@color/divider_color"
                     />
 
 
                 <androidx.cardview.widget.CardView
-                    android:backgroundTint="#C6F8F1"
+                    android:backgroundTint="@color/service_card_bg"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginHorizontal="10dp"
@@ -225,7 +228,7 @@
                                 android:layout_height="wrap_content"
                                 android:textSize="21dp"
                                 android:text="ডাঃ সরদার মোহাম্মাদ মিলন মাহমুদ"
-                                android:textColor="@color/black"
+                                android:textColor="@color/text_primary"
                                 />
 
                             <TextView
@@ -233,7 +236,7 @@
                                 android:layout_height="wrap_content"
                                 android:layout_marginTop="4dp"
                                 android:text="Bera Hospital"
-                                android:textColor="#535050"
+                                android:textColor="@color/text_secondary"
                                 android:textIsSelectable="true"
                                 android:textSize="14sp" />
 
@@ -241,7 +244,7 @@
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
                                 android:text="01711-102640"
-                                android:textColor="#9F4124"
+                                android:textColor="@color/text_accent_phone"
                                 android:textSize="16dp"
                                 android:layout_marginTop="4dp"
                                 android:textIsSelectable="true"
@@ -273,10 +276,10 @@
                                 android:fontFamily="@font/regular"
                                 android:layout_width="match_parent"
                                 android:layout_height="wrap_content"
-                                android:text="Call Now"
+                                android:text="@string/call_now"
                                 android:textSize="15dp"
                                 android:gravity="center"
-                                android:textColor="#3C3B3B"
+                                android:textColor="@color/text_secondary"
                                 android:layout_marginBottom="10dp"/>
 
 
@@ -292,7 +295,7 @@
                 <View
                     android:layout_width="match_parent"
                     android:layout_height="1dp"
-                    android:background="#AFADAD"
+                    android:background="@color/divider_color"
                     />
 
 

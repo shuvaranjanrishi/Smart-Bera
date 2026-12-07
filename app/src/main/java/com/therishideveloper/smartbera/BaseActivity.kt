@@ -1,5 +1,7 @@
 package com.therishideveloper.smartbera
 
+import android.content.pm.PackageManager
+import android.content.res.Configuration
 import android.graphics.Color
 import android.os.Build
 import android.os.Bundle
@@ -35,6 +37,26 @@ open class BaseActivity : AppCompatActivity() {
         applySystemBarInsets()
     }
 
+    protected fun isNightModeActive(): Boolean {
+        val nightModeFlags = resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK
+        return nightModeFlags == Configuration.UI_MODE_NIGHT_YES
+    }
+
+    protected fun getAppVersionName(): String {
+        return runCatching {
+            val packageInfo = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                packageManager.getPackageInfo(
+                    packageName,
+                    PackageManager.PackageInfoFlags.of(0)
+                )
+            } else {
+                @Suppress("DEPRECATION")
+                packageManager.getPackageInfo(packageName, 0)
+            }
+            packageInfo.versionName ?: "1.0.4"
+        }.getOrDefault("1.0.4")
+    }
+
     private fun setupEdgeToEdge() {
         WindowCompat.setDecorFitsSystemWindows(window, false)
         @Suppress("DEPRECATION")
@@ -44,7 +66,7 @@ open class BaseActivity : AppCompatActivity() {
         }
         val controller = WindowInsetsControllerCompat(window, window.decorView)
         controller.isAppearanceLightStatusBars = useLightStatusBar
-        controller.isAppearanceLightNavigationBars = true
+        controller.isAppearanceLightNavigationBars = !isNightModeActive()
     }
 
     private fun applySystemBarInsets() {
@@ -55,6 +77,7 @@ open class BaseActivity : AppCompatActivity() {
         val scrollView = findFirstViewOfType<ScrollView>(rootView)
         val layRoot = rootView.findViewById<View>(R.id.layRoot)
         val navigationView = findFirstViewOfType<NavigationView>(rootView)
+        val drawerFooter = rootView.findViewById<View>(R.id.drawerFooter)
 
         val topBarOrigPad = topBar?.let {
             intArrayOf(it.paddingLeft, it.paddingTop, it.paddingRight, it.paddingBottom)
@@ -63,6 +86,9 @@ open class BaseActivity : AppCompatActivity() {
             intArrayOf(it.paddingLeft, it.paddingTop, it.paddingRight, it.paddingBottom)
         }
         val layRootOrigPad = layRoot?.let {
+            intArrayOf(it.paddingLeft, it.paddingTop, it.paddingRight, it.paddingBottom)
+        }
+        val drawerFooterOrigPad = drawerFooter?.let {
             intArrayOf(it.paddingLeft, it.paddingTop, it.paddingRight, it.paddingBottom)
         }
         val rootOrigPad = intArrayOf(
@@ -165,7 +191,14 @@ open class BaseActivity : AppCompatActivity() {
                 )
             }
 
-            if (navigationView != null) {
+            if (drawerFooter != null && drawerFooterOrigPad != null) {
+                drawerFooter.setPadding(
+                    drawerFooterOrigPad[0],
+                    drawerFooterOrigPad[1],
+                    drawerFooterOrigPad[2],
+                    drawerFooterOrigPad[3] + insets.bottom
+                )
+            } else if (navigationView != null) {
                 navigationView.setPadding(
                     navigationView.paddingLeft,
                     navigationView.paddingTop,
