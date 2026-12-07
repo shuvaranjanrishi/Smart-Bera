@@ -21,70 +21,65 @@
             <LinearLayout
                 android:id="@+id/appBar"
                 android:layout_width="match_parent"
-                android:layout_height="?actionBarSize"
+                android:layout_height="wrap_content"
+                android:minHeight="?actionBarSize"
                 android:background="@color/teal_700"
-                android:gravity="center_horizontal"
+                android:gravity="center_vertical"
                 android:orientation="horizontal"
-                android:paddingStart="15dp"
-                android:paddingEnd="15dp"
+                android:paddingStart="8dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp"
                 android:visibility="visible">
 
                 <ImageView
                     android:id="@+id/imageMenu"
-                    android:layout_width="30dp"
-                    android:layout_height="30dp"
-                    android:layout_gravity="center"
-                    android:layout_marginRight="50dp"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:padding="10dp"
+                    android:contentDescription="মেনু"
+                    android:background="?attr/selectableItemBackgroundBorderless"
                     android:src="@drawable/menu"
                     app:tint="#FFFFFF" />
 
                 <TextView
                     android:id="@+id/textTitle"
-                    android:layout_width="wrap_content"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:layout_marginLeft="35dp"
-                    android:layout_marginRight="10dp"
+                    android:layout_weight="1"
                     android:fontFamily="@font/regular"
                     android:gravity="center"
+                    android:maxLines="1"
+                    android:paddingStart="6dp"
+                    android:paddingEnd="6dp"
                     android:text="স্মার্ট বেড়া"
                     android:textColor="@color/white"
-                    android:textSize="21dp"
-                    android:textStyle="bold"
-
-                    />
-
+                    android:textSize="21sp"
+                    android:textStyle="bold" />
 
                 <LinearLayout
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:layout_gravity="center"
-                    android:layout_marginLeft="38dp"
-                    android:layout_marginTop="4dp"
                     android:background="@drawable/datebg"
+                    android:gravity="center"
                     android:orientation="vertical"
-                    android:padding="3dp"
-
-                    >
+                    android:paddingStart="10dp"
+                    android:paddingEnd="10dp"
+                    android:paddingTop="6dp"
+                    android:paddingBottom="10dp">
 
                     <TextView
                         android:id="@+id/tvDate"
-                        android:layout_width="match_parent"
+                        android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:layout_gravity="center"
-                        android:layout_marginBottom="6dp"
                         android:gravity="center"
-                        android:padding="8dp"
+                        android:maxLines="1"
                         android:text="January 23"
                         android:textColor="#FFFFFF"
-                        android:textSize="11dp"
-                        android:textStyle="bold"
-
-                        />
-
+                        android:textSize="11sp"
+                        android:textStyle="bold" />
 
                 </LinearLayout>
-
 
             </LinearLayout>
 
@@ -230,13 +225,14 @@
                         <GridLayout
                             android:id="@+id/mainGrid"
                             android:layout_width="match_parent"
-                            android:layout_height="650dp"
+                            android:layout_height="wrap_content"
                             android:layout_marginHorizontal="10dp"
                             android:alignmentMode="alignMargins"
                             android:background="#19424242"
                             android:columnCount="3"
                             android:columnOrderPreserved="false"
                             android:paddingTop="10dp"
+                            android:paddingBottom="10dp"
                             android:rowCount="3"
 
                             >

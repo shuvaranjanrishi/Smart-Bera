@@ -1,9 +1,11 @@
 package com.therishideveloper.smartbera
 
 import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import android.widget.ImageView
-import androidx.cardview.widget.CardView
+import android.widget.LinearLayout
+import com.google.android.material.card.MaterialCardView
 
 class Developer : BaseCallActivity() {
 
@@ -11,8 +13,10 @@ class Developer : BaseCallActivity() {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_developer)
 
-        val callMe: CardView = findViewById(R.id.mycall)
-        val linkdin: CardView = findViewById(R.id.linkdin)
+        val callMe: MaterialCardView = findViewById(R.id.mycall)
+        val linkdin: LinearLayout = findViewById(R.id.linkdin)
+        val rowPhone: LinearLayout = findViewById(R.id.rowPhone)
+        val rowEmail: LinearLayout = findViewById(R.id.rowEmail)
         val back: ImageView = findViewById(R.id.back_developer)
 
         back.setOnClickListener {
@@ -21,6 +25,20 @@ class Developer : BaseCallActivity() {
 
         callMe.setOnClickListener {
             callPhoneNumber("01840084581")
+        }
+
+        rowPhone.setOnClickListener {
+            callPhoneNumber("01840084581")
+        }
+
+        rowEmail.setOnClickListener {
+            runCatching {
+                val emailIntent = Intent(Intent.ACTION_SENDTO).apply {
+                    data = Uri.parse("mailto:Imran.hossain11681@gmail.com")
+                    putExtra(Intent.EXTRA_SUBJECT, "Smart Bera App Feedback")
+                }
+                startActivity(emailIntent)
+            }
         }
 
         linkdin.setOnClickListener {

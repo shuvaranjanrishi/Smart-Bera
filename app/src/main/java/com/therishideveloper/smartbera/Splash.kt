@@ -7,9 +7,10 @@ import android.view.WindowManager
 import android.view.animation.AnimationUtils
 import android.widget.ImageView
 import android.widget.ProgressBar
-import androidx.appcompat.app.AppCompatActivity
 
-class Splash : AppCompatActivity() {
+class Splash : BaseActivity() {
+
+    override val useLightStatusBar: Boolean = true
 
     private lateinit var progressBar: ProgressBar
     private lateinit var logo: ImageView

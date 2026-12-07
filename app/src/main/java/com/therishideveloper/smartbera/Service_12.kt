@@ -3,10 +3,9 @@ package com.therishideveloper.smartbera
 import android.content.Intent
 import android.os.Bundle
 import android.widget.ImageView
-import androidx.appcompat.app.AppCompatActivity
 import androidx.cardview.widget.CardView
 
-class Service_12 : AppCompatActivity() {
+class Service_12 : BaseActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

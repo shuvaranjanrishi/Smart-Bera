@@ -29,11 +29,10 @@ import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.AlertDialog
-import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
 import com.airbnb.lottie.LottieAnimationView
 
-class Web_browser : AppCompatActivity() {
+class Web_browser : BaseActivity() {
 
     private lateinit var webView: WebView
     private lateinit var layNonet: LinearLayout

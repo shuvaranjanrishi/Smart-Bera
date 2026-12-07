@@ -1,6 +1,8 @@
 package com.therishideveloper.smartbera
 
+import android.content.ActivityNotFoundException
 import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import android.widget.ImageView
 import android.widget.TextView
@@ -8,7 +10,6 @@ import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.appcompat.app.ActionBarDrawerToggle
 import androidx.appcompat.app.AlertDialog
-import androidx.appcompat.app.AppCompatActivity
 import androidx.cardview.widget.CardView
 import androidx.core.view.GravityCompat
 import androidx.drawerlayout.widget.DrawerLayout
@@ -21,7 +22,7 @@ import java.util.Date
 import java.util.Locale
 import java.util.TimeZone
 
-class MainActivity : AppCompatActivity() {
+class MainActivity : BaseActivity() {
 
     private lateinit var drawerLayout: DrawerLayout
     private lateinit var navigationView: NavigationView
@@ -90,14 +91,21 @@ class MainActivity : AppCompatActivity() {
                     startActivity(nextActivity)
                     drawerLayout.closeDrawers()
                 }
+                R.id.mRate -> {
+                    openPlayStore()
+                    drawerLayout.closeDrawers()
+                }
                 R.id.mShare -> {
                     try {
                         val shareIntent = Intent(Intent.ACTION_SEND).apply {
                             type = "text/plain"
-                            putExtra(Intent.EXTRA_SUBJECT, "My application name")
-                            putExtra(Intent.EXTRA_TEXT, "\nLet me recommend you this application\n\n")
+                            putExtra(Intent.EXTRA_SUBJECT, getString(R.string.app_name))
+                            putExtra(
+                                Intent.EXTRA_TEXT,
+                                "\nস্মার্ট বেড়া - জরুরি সকল সেবা হাতের মুঠোয়\n$PLAY_STORE_URL\n"
+                            )
                         }
-                        startActivity(Intent.createChooser(shareIntent, "choose one"))
+                        startActivity(Intent.createChooser(shareIntent, "Share via"))
                     } catch (_: Exception) {
                     }
                     drawerLayout.closeDrawers()
@@ -190,6 +198,19 @@ class MainActivity : AppCompatActivity() {
         })
     }
 
+    private fun openPlayStore() {
+        try {
+            startActivity(
+                Intent(
+                    Intent.ACTION_VIEW,
+                    Uri.parse("market://details?id=com.therishideveloper.smartbera")
+                )
+            )
+        } catch (_: ActivityNotFoundException) {
+            startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(PLAY_STORE_URL)))
+        }
+    }
+
     private fun openWeb(url: String, title: String) {
         Web_browser.WEBSITE_LINK = url
         Web_browser.WEBSITE_TITLE = title
@@ -198,5 +219,7 @@ class MainActivity : AppCompatActivity() {
 
     companion object {
         private const val TIME_INTERVAL = 2000
+        private const val PLAY_STORE_URL =
+            "https://play.google.com/store/apps/details?id=com.therishideveloper.smartbera"
     }
 }

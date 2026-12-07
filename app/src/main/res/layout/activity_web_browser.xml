@@ -28,36 +28,40 @@
                 android:id="@+id/layMyProfile"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
+                android:minHeight="?attr/actionBarSize"
                 android:layout_alignParentTop="true"
                 android:background="@color/app_themecolor"
-                android:gravity="left|center"
+                android:gravity="center_vertical"
                 android:orientation="horizontal"
+                android:paddingStart="8dp"
+                android:paddingEnd="12dp"
                 tools:ignore="RtlHardcoded">
 
                 <ImageView
                     android:id="@+id/imgBack"
-                    android:layout_width="35dp"
-                    android:layout_height="35dp"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:padding="10dp"
                     android:clickable="true"
                     android:focusable="true"
-                    android:foreground="?attr/selectableItemBackgroundBorderless"
-                    android:paddingTop="8dp"
+                    android:contentDescription="ফিরে যান"
+                    android:background="?attr/selectableItemBackgroundBorderless"
                     android:src="@drawable/back"
                     android:tag="back" />
 
                 <TextView
                     android:id="@+id/webTitile"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
                     android:gravity="center"
-                    android:paddingTop="5dp"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:paddingEnd="40dp"
                     android:text="Website Loading"
                     android:textColor="#FFFFFF"
-                    android:textSize="20sp"
-                    android:textStyle="normal"
-
-                    />
-
+                    android:textSize="19sp"
+                    android:textStyle="bold" />
 
             </LinearLayout>
 

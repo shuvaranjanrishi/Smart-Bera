@@ -1,133 +1,369 @@
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/AboutApp"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
+    android:background="#F3F8F8"
+    android:orientation="vertical"
     tools:context=".About_app">
 
-
-    <LinearLayout
+    <androidx.appcompat.widget.Toolbar
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical"
-        android:id="@+id/AboutApp"
-        android:visibility="visible"
-        android:layout_alignParentTop="true"
-        >
+        android:minHeight="?attr/actionBarSize"
+        android:background="@color/app_themecolor"
+        app:contentInsetStart="0dp">
 
-        <androidx.appcompat.widget.Toolbar
+        <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="50dp"
-            android:background="@color/app_themecolor"
-            >
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingStart="8dp"
+            android:paddingEnd="16dp">
 
             <ImageView
                 android:id="@+id/back_about"
-                android:layout_width="30dp"
-                android:layout_height="30dp"
-                android:src="@drawable/back"
-                />
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:padding="10dp"
+                android:contentDescription="ফিরে যান"
+                android:background="?attr/selectableItemBackgroundBorderless"
+                android:src="@drawable/back" />
+
             <TextView
-                android:fontFamily="@font/regular"
-                android:layout_width="match_parent"
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:fontFamily="@font/regular"
+                android:gravity="center"
+                android:paddingEnd="40dp"
                 android:text="অ্যাপ সম্পর্কে"
                 android:textColor="@color/white"
-                android:layout_marginLeft="120dp"
-                android:textSize="20dp"
-                />
+                android:textSize="20sp"
+                android:textStyle="bold" />
 
+        </LinearLayout>
 
-        </androidx.appcompat.widget.Toolbar>
+    </androidx.appcompat.widget.Toolbar>
 
-        <ScrollView
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:scrollbars="none">
+
+        <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            >
+            android:orientation="vertical"
+            android:padding="16dp">
 
-            <LinearLayout
+            <!-- Hero App Identity Card -->
+            <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="#FFFFFF"
-                tools:ignore="Orientation">
+                android:layout_marginBottom="14dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="3dp"
+                app:strokeColor="#D5ECEA"
+                app:strokeWidth="1dp">
 
-                <androidx.cardview.widget.CardView
-                    android:backgroundTint="#E5F0F4"
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginHorizontal="10dp"
-                    android:layout_marginVertical="15dp"
-                    app:cardCornerRadius="7dp"
-                    app:cardElevation="0dp"
-                    android:outlineSpotShadowColor="#009688"
-
-                    >
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical">
 
                     <LinearLayout
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
+                        android:background="@color/app_themecolor"
+                        android:gravity="center"
                         android:orientation="vertical"
-                        >
+                        android:paddingTop="22dp"
+                        android:paddingBottom="22dp"
+                        android:paddingHorizontal="16dp">
+
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="88dp"
+                            android:layout_height="88dp"
+                            app:cardBackgroundColor="@color/white"
+                            app:cardCornerRadius="44dp"
+                            app:cardElevation="4dp"
+                            app:strokeColor="#B2DFDB"
+                            app:strokeWidth="2dp">
+
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:contentDescription="Smart Bera Logo"
+                                android:padding="4dp"
+                                android:scaleType="centerCrop"
+                                android:src="@drawable/logosb" />
+
+                        </com.google.android.material.card.MaterialCardView>
 
                         <TextView
-                            android:layout_width="match_parent"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="আসসালামু আলাইকুম, প্রিয় বেড়াবাসী  আমাদের এই অনলাইন সেবামূলক অ্যাপটিতে যুক্ত হওয়ার জন্য আপনাদের সবাইকে জানাই স্বাগতম।
-আপনাদের সুবিধার কথা চিন্তা করে বেড়া-থানা বাসীদের জন্য এই অনলাইন সেবামূলক অ্যাপটি তৈরি করা। অ্যাপটি  ব্যবহার করে আপনার কেমন
-লাগছে সেটা আমাদের সাথে শেয়ার করতে পারেন।অ্যাপটি ব্যবহারে কোনো রকম সমস্যা অনুভব করলে অবশ্যই আমাদের সাথে যোগাযোগ করবেন ,আমরা সর্বোচ্চ চেষ্টা করে যাবো আপনাদের
-ভালো সার্ভিস দেওয়ার জন্য। অ্যাপটিতে যদি আপনারা কোনো সেবা যুক্ত করতে চান বা মনে করেন যে এই সেবাটি যুক্ত করলে আপনাদের
-উপকার হবে তাহলে অবশ্যই আমাদের জানাবেন আমরা সেই সেবাটি যুক্ত করার চেষ্টা করবো। ধন্যবাদ... "
-                            android:textSize="16sp"
-                            android:textColor="#474646"
-                            android:padding="20dp"
-                            android:justificationMode="inter_word"
-                            />
-
-                        <ImageView
-                            android:layout_width="100dp"
-                            android:layout_height="100dp"
                             android:layout_marginTop="12dp"
-                            android:layout_gravity="center"
-                            android:src="@drawable/app_self"
-                            tools:ignore="MissingConstraints" />
+                            android:fontFamily="@font/regular"
+                            android:text="স্মার্ট বেড়া"
+                            android:textColor="@color/white"
+                            android:textSize="22sp"
+                            android:textStyle="bold" />
 
-                        <androidx.constraintlayout.widget.ConstraintLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="match_parent"
-                            android:padding="8dp">
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:fontFamily="@font/regular"
+                            android:text="জরুরি সকল সেবা হাতের মুঠোয়"
+                            android:textColor="#E0F2F1"
+                            android:textSize="13sp" />
 
-                        </androidx.constraintlayout.widget.ConstraintLayout>
+                        <com.google.android.material.card.MaterialCardView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            app:cardBackgroundColor="#1F000000"
+                            app:cardCornerRadius="20dp"
+                            app:cardElevation="0dp"
+                            app:strokeColor="#4DFFFFFF"
+                            app:strokeWidth="1dp">
+
+                            <TextView
+                                android:id="@+id/tvAppVersion"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:paddingHorizontal="14dp"
+                                android:paddingVertical="5dp"
+                                android:text="ভার্সন: v1.0.4"
+                                android:textColor="@color/white"
+                                android:textSize="12sp"
+                                android:textStyle="bold" />
+
+                        </com.google.android.material.card.MaterialCardView>
 
                     </LinearLayout>
 
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="16dp"
+                        android:paddingVertical="12dp">
 
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/regular"
+                            android:text="বেড়া উপজেলা, পাবনা — অনলাইন নাগরিক সেবা প্ল্যাটফর্ম"
+                            android:textAlignment="center"
+                            android:textColor="#00695C"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
 
-                </androidx.cardview.widget.CardView>
+                    </LinearLayout>
 
+                </LinearLayout>
 
+            </com.google.android.material.card.MaterialCardView>
 
+            <!-- About Description Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="2dp"
+                app:strokeColor="#E0ECEB"
+                app:strokeWidth="1dp">
 
-                <View
+                <LinearLayout
                     android:layout_width="match_parent"
-                    android:layout_height="1dp"
-                    android:background="#AFADAD"
-                    />
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="18dp">
 
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/regular"
+                        android:text="আমাদের লক্ষ্য ও উদ্দেশ্য"
+                        android:textColor="#027E7D"
+                        android:textSize="17sp"
+                        android:textStyle="bold" />
 
+                    <View
+                        android:layout_width="44dp"
+                        android:layout_height="3dp"
+                        android:layout_marginTop="4dp"
+                        android:layout_marginBottom="12dp"
+                        android:background="#027E7D" />
 
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:justificationMode="inter_word"
+                        android:lineSpacingExtra="5dp"
+                        android:text="আসসালামু আলাইকুম, প্রিয় বেড়াবাসী। আমাদের এই অনলাইন সেবামূলক অ্যাপটিতে যুক্ত হওয়ার জন্য আপনাদের সবাইকে জানাই স্বাগতম। আপনাদের সুবিধার কথা চিন্তা করে বেড়া-থানাবাসীদের জন্য এই অনলাইন সেবামূলক অ্যাপটি তৈরি করা। অ্যাপটি ব্যবহার করে আপনার কেমন লাগছে সেটা আমাদের সাথে শেয়ার করতে পারেন। অ্যাপটি ব্যবহারে কোনো রকম সমস্যা অনুভব করলে অবশ্যই আমাদের সাথে যোগাযোগ করবেন, আমরা সর্বোচ্চ চেষ্টা করে যাবো আপনাদের ভালো সার্ভিস দেওয়ার জন্য। অ্যাপটিতে যদি আপনারা কোনো সেবা যুক্ত করতে চান তাহলে অবশ্যই আমাদের জানাবেন, আমরা সেই সেবাটি যুক্ত করার চেষ্টা করবো। ধন্যবাদ..."
+                        android:textColor="#424242"
+                        android:textSize="15sp" />
 
+                    <ImageView
+                        android:layout_width="96dp"
+                        android:layout_height="96dp"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="14dp"
+                        android:contentDescription="App Illustration"
+                        android:src="@drawable/app_self" />
 
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Quick Services Highlight Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="14dp"
+                app:cardBackgroundColor="#EAF6F5"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="1dp"
+                app:strokeColor="#CBE8E5"
+                app:strokeWidth="1dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/regular"
+                        android:text="অ্যাপে যা যা থাকছে"
+                        android:textColor="#00695C"
+                        android:textSize="16sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:lineSpacingExtra="4dp"
+                        android:text="• জরুরি সেবা: থানা পুলিশ, ফায়ার সার্ভিস, অ্যাম্বুলেন্স ও ৯৯৯ হেল্পলাইন\n• স্বাস্থ্যসেবা: হাসপাতাল, বিশেষজ্ঞ ডাক্তার ও রক্তদাতা তথ্য\n• নাগরিক ও দৈনন্দিন সেবা: ই-সেবা, সংবাদ, বাস টিকেট, পল্লী বিদ্যুৎ ও চাকরির খবর"
+                        android:textColor="#37474F"
+                        android:textSize="14sp" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Action Buttons Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/btnRateApp"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    app:cardBackgroundColor="@color/app_themecolor"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="2dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="12dp">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:contentDescription="Rate App"
+                            android:src="@drawable/rateapp"
+                            app:tint="@color/white" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:fontFamily="@font/regular"
+                            android:text="রেট দিন"
+                            android:textColor="@color/white"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/btnShareApp"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:foreground="?attr/selectableItemBackground"
+                    app:cardBackgroundColor="@color/white"
+                    app:cardCornerRadius="14dp"
+                    app:cardElevation="2dp"
+                    app:strokeColor="@color/app_themecolor"
+                    app:strokeWidth="1.5dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:gravity="center"
+                        android:orientation="horizontal"
+                        android:paddingHorizontal="12dp">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:contentDescription="Share App"
+                            android:src="@drawable/share"
+                            app:tint="@color/app_themecolor" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="8dp"
+                            android:fontFamily="@font/regular"
+                            android:text="শেয়ার করুন"
+                            android:textColor="@color/app_themecolor"
+                            android:textSize="15sp"
+                            android:textStyle="bold" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
 
             </LinearLayout>
 
+        </LinearLayout>
 
-        </ScrollView>
+    </ScrollView>
 
-
-
-
-    </LinearLayout>
-
-
-</RelativeLayout>
+</LinearLayout>
