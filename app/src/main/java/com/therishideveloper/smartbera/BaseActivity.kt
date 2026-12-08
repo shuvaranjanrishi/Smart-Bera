@@ -1,5 +1,6 @@
 package com.therishideveloper.smartbera
 
+import android.content.Context
 import android.content.pm.PackageManager
 import android.content.res.Configuration
 import android.graphics.Color
@@ -21,6 +22,10 @@ import com.google.android.material.navigation.NavigationView
 open class BaseActivity : AppCompatActivity() {
 
     protected open val useLightStatusBar: Boolean = false
+
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(SettingsPrefs.wrapContext(newBase))
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

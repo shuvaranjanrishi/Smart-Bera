@@ -1,8 +1,10 @@
 package com.therishideveloper.smartbera
 
 import android.content.Context
+import android.content.res.Configuration
+import android.os.LocaleList
 import androidx.appcompat.app.AppCompatDelegate
-import androidx.core.os.LocaleListCompat
+import java.util.Locale
 
 object SettingsPrefs {
     private const val PREFS_NAME = "smart_bera_settings"
@@ -21,8 +23,7 @@ object SettingsPrefs {
         context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             .edit()
             .putString(KEY_LANGUAGE, langCode)
-            .apply()
-        applyLanguage(langCode)
+            .commit()
     }
 
     fun isDarkMode(context: Context): Boolean {
@@ -34,13 +35,8 @@ object SettingsPrefs {
         context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)
             .edit()
             .putBoolean(KEY_DARK_MODE, enabled)
-            .apply()
+            .commit()
         applyTheme(enabled)
-    }
-
-    fun applySavedSettings(context: Context) {
-        applyTheme(isDarkMode(context))
-        applyLanguage(getLanguage(context))
     }
 
     fun applyTheme(isDark: Boolean) {
@@ -54,10 +50,13 @@ object SettingsPrefs {
         }
     }
 
-    fun applyLanguage(langCode: String) {
-        val targetLocales = LocaleListCompat.forLanguageTags(langCode)
-        if (AppCompatDelegate.getApplicationLocales() != targetLocales) {
-            AppCompatDelegate.setApplicationLocales(targetLocales)
-        }
+    fun wrapContext(context: Context): Context {
+        val langCode = getLanguage(context)
+        val locale = Locale.forLanguageTag(langCode)
+        Locale.setDefault(locale)
+        val config = Configuration(context.resources.configuration)
+        config.setLocales(LocaleList(locale))
+        config.setLayoutDirection(locale)
+        return context.createConfigurationContext(config)
     }
 }

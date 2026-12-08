@@ -64,7 +64,7 @@ class MainActivity : BaseActivity() {
 
         tvDate = findViewById(R.id.tvDate)
         val dateLocale = if (SettingsPrefs.getLanguage(this) == SettingsPrefs.LANG_BANGLA) {
-            Locale("bn", "BD")
+            Locale.forLanguageTag("bn-BD")
         } else {
             Locale.US
         }
@@ -234,6 +234,7 @@ class MainActivity : BaseActivity() {
                 SettingsPrefs.LANG_BANGLA
             }
             SettingsPrefs.setLanguage(this, nextLang)
+            recreate()
         }
 
         btnToggleTheme.setOnClickListener {
