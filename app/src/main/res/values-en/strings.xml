@@ -73,17 +73,31 @@
 
     <!-- Developer -->
     <string name="developer_title">About Developer</string>
-    <string name="developer_team_name">Team Smart Bera</string>
-    <string name="developer_role">Android App Developers</string>
-    <string name="developer_members_label">Development Team Members</string>
-    <string name="developer_contact_title">Contact Information</string>
-    <string name="developer_phone_label">WhatsApp / Mobile</string>
-    <string name="developer_email_label">Email</string>
-    <string name="developer_website_label">Website</string>
-    <string name="developer_website_cta">Visit Google Sites</string>
-    <string name="developer_location_label">Location</string>
-    <string name="developer_location_value">Dhaka, Bangladesh</string>
-    <string name="developer_call_cta">Call Now</string>
+    <string name="developer_brand_badge">The Rishi Developer</string>
+    <string name="developer_name">Shuva Ranjan Rishi</string>
+    <string name="developer_role">Software Engineer</string>
+    <string name="developer_university">Sylhet International University</string>
+    <string name="developer_send_email_label">Send Email:</string>
+    <string name="developer_email_address">therishideveloper95@gmail.com</string>
+    <string name="developer_copy_email">Copy Email</string>
+    <string name="developer_email_copied">Email copied to clipboard</string>
+    <string name="developer_mission_title">Mission &amp; Tech Service</string>
+    <string name="developer_mission_body">Our primary goal is to build accurate, feature-rich, and user-friendly mobile applications combining reliable local information, essential citizen services, and modern digital experiences. Any valuable suggestions or feedback from you are warmly welcomed.</string>
+    <string name="developer_more_apps_title">More Apps (The Rishi Developer)</string>
+    <string name="developer_play_store_label">Google Play Store</string>
+    <string name="developer_more_apps_subtitle">Explore and install other popular mobile apps developed by The Rishi Developer directly on Play Store:</string>
+    <string name="developer_install">Install</string>
+    <string name="developer_app1_title">Sanatani Baby Names</string>
+    <string name="developer_app1_category">Religion &amp; Family</string>
+    <string name="developer_app1_desc">Traditional Hindu baby boy &amp; girl names with meanings...</string>
+    <string name="developer_app2_title">Daily Expense</string>
+    <string name="developer_app2_category">Finance &amp; Accounts</string>
+    <string name="developer_app2_desc">Offline personal income, expense &amp; budget tracker...</string>
+    <string name="developer_app3_title">Dream House</string>
+    <string name="developer_app3_category">House &amp; Project Mgmt</string>
+    <string name="developer_app3_desc">Home construction cost &amp; material tracker...</string>
+    <string name="developer_view_all_apps">View All Apps on Google Play Store →</string>
+    <string name="developer_footer_copyright">The Rishi Developer · All Rights Reserved · 2026</string>
 
     <!-- Common & Service Pages -->
     <string name="call_now">Call Now</string>

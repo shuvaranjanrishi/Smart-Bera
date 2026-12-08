@@ -72,18 +72,32 @@
     <string name="btn_share_app">শেয়ার করুন</string>
 
     <!-- Developer -->
-    <string name="developer_title">ডেভেলপার সম্পর্কে</string>
-    <string name="developer_team_name">টিম স্মার্ট বেড়া</string>
-    <string name="developer_role">Android App Developers</string>
-    <string name="developer_members_label">ডেভেলপমেন্ট টিম সদস্যবৃন্দ</string>
-    <string name="developer_contact_title">যোগাযোগের তথ্য</string>
-    <string name="developer_phone_label">WhatsApp / মোবাইল</string>
-    <string name="developer_email_label">ইমেইল</string>
-    <string name="developer_website_label">ওয়েবসাইট</string>
-    <string name="developer_website_cta">Visit Google Sites</string>
-    <string name="developer_location_label">ঠিকানা</string>
-    <string name="developer_location_value">ঢাকা, বাংলাদেশ</string>
-    <string name="developer_call_cta">সরাসরি কল করুন</string>
+    <string name="developer_title">ডেভেলপার পরিচিতি</string>
+    <string name="developer_brand_badge">দ্য ঋষি ডেভেলপার (The Rishi Developer)</string>
+    <string name="developer_name">শুভ রঞ্জন ঋষি</string>
+    <string name="developer_role">সফটওয়্যার ইঞ্জিনিয়ার</string>
+    <string name="developer_university">সিলেট ইন্টারন্যাশনাল ইউনিভার্সিটি</string>
+    <string name="developer_send_email_label">ইমেইল পাঠান:</string>
+    <string name="developer_email_address">therishideveloper95@gmail.com</string>
+    <string name="developer_copy_email">কপি করুন</string>
+    <string name="developer_email_copied">ইমেইল কপি করা হয়েছে</string>
+    <string name="developer_mission_title">লক্ষ্য ও প্রযুক্তি সেবা</string>
+    <string name="developer_mission_body">সঠিক নাগরিক তথ্য, জরুরি সেবা ও আধুনিক ডিজিটাল অভিজ্ঞতার সমন্বয়ে নির্ভুল, সমৃদ্ধ এবং ব্যবহারকারীবান্ধব মোবাইল অ্যাপ্লিকেশন তৈরি করাই আমাদের মূল প্রয়াস। আপনার যেকোনো মূল্যবান পরামর্শ বা মতামত সাদরে গ্রহণযোগ্য।</string>
+    <string name="developer_more_apps_title">আরো অ্যাপস (The Rishi Developer)</string>
+    <string name="developer_play_store_label">গুগল প্লে স্টোর</string>
+    <string name="developer_more_apps_subtitle">দ্য ঋষি ডেভেলপার কর্তৃক তৈরিকৃত অন্যান্য জনপ্রিয় মোবাইল অ্যাপস সরাসরি প্লে স্টোরে দেখুন ও ইনস্টল করুন:</string>
+    <string name="developer_install">ইনস্টল</string>
+    <string name="developer_app1_title">সনাতনী শিশুদের সুন্দর নাম</string>
+    <string name="developer_app1_category">ধর্ম ও পরিবার</string>
+    <string name="developer_app1_desc">অর্থসহ হিন্দু সনাতনী পুত্র ও কন্যা সন্তানের নাম...</string>
+    <string name="developer_app2_title">Daily Expense - দৈনিক আয় ব্যয়</string>
+    <string name="developer_app2_category">ফাইন্যান্স ও হিসাব</string>
+    <string name="developer_app2_desc">অফলাইন ব্যক্তিগত আয়-ব্যয় ও বাজেট ট্র্যাকার...</string>
+    <string name="developer_app3_title">Dream House - বাড়ি নির্মাণ হিসাব</string>
+    <string name="developer_app3_category">হাউস ও প্রজেক্ট ম্যানেজমেন্ট</string>
+    <string name="developer_app3_desc">বাড়ি নির্মাণ খরচ ট্র্যাকার ও হিসাব-নিকাশ...</string>
+    <string name="developer_view_all_apps">গুগল প্লে স্টোরে সকল অ্যাপস দেখুন →</string>
+    <string name="developer_footer_copyright">দ্য ঋষি ডেভেলপার · সর্বস্বত্ব সংরক্ষিত · ২০২৬</string>
 
     <!-- Common & Service Pages -->
     <string name="call_now">কল করুন</string>
