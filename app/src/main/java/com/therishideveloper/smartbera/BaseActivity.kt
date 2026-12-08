@@ -58,8 +58,8 @@ open class BaseActivity : AppCompatActivity() {
                 @Suppress("DEPRECATION")
                 packageManager.getPackageInfo(packageName, 0)
             }
-            packageInfo.versionName ?: "1.0.4"
-        }.getOrDefault("1.0.4")
+            packageInfo.versionName ?: "1.0.5"
+        }.getOrDefault("1.0.5")
     }
 
     private fun setupEdgeToEdge() {
